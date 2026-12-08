@@ -1,8 +1,11 @@
-﻿  profile.cpp
-D:\Assignment2\Rabin2026\profile.cpp(178,22): warning C4456: declaration of 'i' hides previous local declaration
+﻿  Rabin2026.cpp
+  profile.cpp
+D:\Assignment2\Rabin2026\profile.cpp(177,22): warning C4456: declaration of 'i' hides previous local declaration
       D:\Assignment2\Rabin2026\profile.cpp(129,18):
       see declaration of 'i'
   
+  Running Code Analysis for C/C++...
+  Generating Code...
   Rabin2026.vcxproj -> D:\Assignment2\Rabin2026\x64\Debug\Rabin2026.exe
 D:\Assignment2\Rabin2026\custom_time.cpp(27): warning C26440: Function 'InitTime' can be declared 'noexcept' (f.6).
 D:\Assignment2\Rabin2026\custom_time.cpp(29): warning C26493: Don't use C-style casts (type.4).
@@ -47,103 +50,95 @@ D:\Assignment2\Rabin2026\profile.cpp(144): warning C26446: Prefer to use gsl::at
 D:\Assignment2\Rabin2026\profile.cpp(146): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
 D:\Assignment2\Rabin2026\profile.cpp(150): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
 D:\Assignment2\Rabin2026\profile.cpp(150): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
+D:\Assignment2\Rabin2026\profile.cpp(154): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
 D:\Assignment2\Rabin2026\profile.cpp(156): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
-D:\Assignment2\Rabin2026\profile.cpp(157): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
-D:\Assignment2\Rabin2026\profile.cpp(163): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
+D:\Assignment2\Rabin2026\profile.cpp(162): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
+D:\Assignment2\Rabin2026\profile.cpp(164): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
 D:\Assignment2\Rabin2026\profile.cpp(165): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
-D:\Assignment2\Rabin2026\profile.cpp(166): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
-D:\Assignment2\Rabin2026\profile.cpp(180): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
+D:\Assignment2\Rabin2026\profile.cpp(179): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
 D:\Assignment2\Rabin2026\profile.cpp(138): warning C26482: Only index into arrays using constant expressions (bounds.2).
 D:\Assignment2\Rabin2026\profile.cpp(144): warning C26482: Only index into arrays using constant expressions (bounds.2).
 D:\Assignment2\Rabin2026\profile.cpp(146): warning C26482: Only index into arrays using constant expressions (bounds.2).
 D:\Assignment2\Rabin2026\profile.cpp(150): warning C26482: Only index into arrays using constant expressions (bounds.2).
+D:\Assignment2\Rabin2026\profile.cpp(154): warning C26482: Only index into arrays using constant expressions (bounds.2).
+D:\Assignment2\Rabin2026\profile.cpp(154): warning C26485: Expression '(g_samples[i]).szName': No array to pointer decay (bounds.3).
 D:\Assignment2\Rabin2026\profile.cpp(156): warning C26482: Only index into arrays using constant expressions (bounds.2).
 D:\Assignment2\Rabin2026\profile.cpp(156): warning C26485: Expression '(g_samples[i]).szName': No array to pointer decay (bounds.3).
-D:\Assignment2\Rabin2026\profile.cpp(157): warning C26482: Only index into arrays using constant expressions (bounds.2).
-D:\Assignment2\Rabin2026\profile.cpp(157): warning C26485: Expression '(g_samples[i]).szName': No array to pointer decay (bounds.3).
-D:\Assignment2\Rabin2026\profile.cpp(160): warning C26485: Expression 'ave': No array to pointer decay (bounds.3).
-D:\Assignment2\Rabin2026\profile.cpp(161): warning C26485: Expression 'min': No array to pointer decay (bounds.3).
-D:\Assignment2\Rabin2026\profile.cpp(162): warning C26485: Expression 'max': No array to pointer decay (bounds.3).
-D:\Assignment2\Rabin2026\profile.cpp(163): warning C26485: Expression 'num': No array to pointer decay (bounds.3).
-D:\Assignment2\Rabin2026\profile.cpp(163): warning C26482: Only index into arrays using constant expressions (bounds.2).
-D:\Assignment2\Rabin2026\profile.cpp(165): warning C26485: Expression 'indentedName': No array to pointer decay (bounds.3).
+D:\Assignment2\Rabin2026\profile.cpp(159): warning C26485: Expression 'ave': No array to pointer decay (bounds.3).
+D:\Assignment2\Rabin2026\profile.cpp(160): warning C26485: Expression 'min': No array to pointer decay (bounds.3).
+D:\Assignment2\Rabin2026\profile.cpp(161): warning C26485: Expression 'max': No array to pointer decay (bounds.3).
+D:\Assignment2\Rabin2026\profile.cpp(162): warning C26485: Expression 'num': No array to pointer decay (bounds.3).
+D:\Assignment2\Rabin2026\profile.cpp(162): warning C26482: Only index into arrays using constant expressions (bounds.2).
+D:\Assignment2\Rabin2026\profile.cpp(164): warning C26485: Expression 'indentedName': No array to pointer decay (bounds.3).
+D:\Assignment2\Rabin2026\profile.cpp(164): warning C26482: Only index into arrays using constant expressions (bounds.2).
+D:\Assignment2\Rabin2026\profile.cpp(164): warning C26485: Expression '(g_samples[i]).szName': No array to pointer decay (bounds.3).
 D:\Assignment2\Rabin2026\profile.cpp(165): warning C26482: Only index into arrays using constant expressions (bounds.2).
-D:\Assignment2\Rabin2026\profile.cpp(165): warning C26485: Expression '(g_samples[i]).szName': No array to pointer decay (bounds.3).
-D:\Assignment2\Rabin2026\profile.cpp(166): warning C26482: Only index into arrays using constant expressions (bounds.2).
-D:\Assignment2\Rabin2026\profile.cpp(167): warning C26485: Expression 'name': No array to pointer decay (bounds.3).
+D:\Assignment2\Rabin2026\profile.cpp(166): warning C26485: Expression 'name': No array to pointer decay (bounds.3).
+D:\Assignment2\Rabin2026\profile.cpp(166): warning C26485: Expression 'indentedName': No array to pointer decay (bounds.3).
 D:\Assignment2\Rabin2026\profile.cpp(167): warning C26485: Expression 'indentedName': No array to pointer decay (bounds.3).
-D:\Assignment2\Rabin2026\profile.cpp(168): warning C26485: Expression 'indentedName': No array to pointer decay (bounds.3).
-D:\Assignment2\Rabin2026\profile.cpp(168): warning C26485: Expression 'name': No array to pointer decay (bounds.3).
-D:\Assignment2\Rabin2026\profile.cpp(171): warning C26485: Expression 'line': No array to pointer decay (bounds.3).
-D:\Assignment2\Rabin2026\profile.cpp(171): warning C26485: Expression 'ave': No array to pointer decay (bounds.3).
-D:\Assignment2\Rabin2026\profile.cpp(171): warning C26485: Expression 'min': No array to pointer decay (bounds.3).
-D:\Assignment2\Rabin2026\profile.cpp(171): warning C26485: Expression 'max': No array to pointer decay (bounds.3).
-D:\Assignment2\Rabin2026\profile.cpp(171): warning C26485: Expression 'num': No array to pointer decay (bounds.3).
-D:\Assignment2\Rabin2026\profile.cpp(171): warning C26485: Expression 'indentedName': No array to pointer decay (bounds.3).
-D:\Assignment2\Rabin2026\profile.cpp(173): warning C26485: Expression 'line': No array to pointer decay (bounds.3).
-D:\Assignment2\Rabin2026\profile.cpp(180): warning C26482: Only index into arrays using constant expressions (bounds.2).
+D:\Assignment2\Rabin2026\profile.cpp(167): warning C26485: Expression 'name': No array to pointer decay (bounds.3).
+D:\Assignment2\Rabin2026\profile.cpp(170): warning C26485: Expression 'line': No array to pointer decay (bounds.3).
+D:\Assignment2\Rabin2026\profile.cpp(170): warning C26485: Expression 'ave': No array to pointer decay (bounds.3).
+D:\Assignment2\Rabin2026\profile.cpp(170): warning C26485: Expression 'min': No array to pointer decay (bounds.3).
+D:\Assignment2\Rabin2026\profile.cpp(170): warning C26485: Expression 'max': No array to pointer decay (bounds.3).
+D:\Assignment2\Rabin2026\profile.cpp(170): warning C26485: Expression 'num': No array to pointer decay (bounds.3).
+D:\Assignment2\Rabin2026\profile.cpp(170): warning C26485: Expression 'indentedName': No array to pointer decay (bounds.3).
+D:\Assignment2\Rabin2026\profile.cpp(172): warning C26485: Expression 'line': No array to pointer decay (bounds.3).
+D:\Assignment2\Rabin2026\profile.cpp(179): warning C26482: Only index into arrays using constant expressions (bounds.2).
 D:\Assignment2\Rabin2026\profile.cpp(142): warning C26494: Variable 'num' is uninitialized. Always initialize an object (type.5).
-D:\Assignment2\Rabin2026\profile.cpp(142): warning C26494: Variable 'min' is uninitialized. Always initialize an object (type.5).
 D:\Assignment2\Rabin2026\profile.cpp(142): warning C26494: Variable 'max' is uninitialized. Always initialize an object (type.5).
+D:\Assignment2\Rabin2026\profile.cpp(142): warning C26494: Variable 'min' is uninitialized. Always initialize an object (type.5).
 D:\Assignment2\Rabin2026\profile.cpp(142): warning C26494: Variable 'ave' is uninitialized. Always initialize an object (type.5).
 D:\Assignment2\Rabin2026\profile.cpp(141): warning C26494: Variable 'indentedName' is uninitialized. Always initialize an object (type.5).
 D:\Assignment2\Rabin2026\profile.cpp(141): warning C26494: Variable 'name' is uninitialized. Always initialize an object (type.5).
 D:\Assignment2\Rabin2026\profile.cpp(141): warning C26494: Variable 'line' is uninitialized. Always initialize an object (type.5).
-D:\Assignment2\Rabin2026\profile.cpp(140): warning C26494: Variable 'maxTime' is uninitialized. Always initialize an object (type.5).
-D:\Assignment2\Rabin2026\profile.cpp(140): warning C26494: Variable 'minTime' is uninitialized. Always initialize an object (type.5).
-D:\Assignment2\Rabin2026\profile.cpp(140): warning C26494: Variable 'aveTime' is uninitialized. Always initialize an object (type.5).
 D:\Assignment2\Rabin2026\profile.cpp(140): warning C26494: Variable 'percentTime' is uninitialized. Always initialize an object (type.5).
 D:\Assignment2\Rabin2026\profile.cpp(140): warning C26494: Variable 'sampleTime' is uninitialized. Always initialize an object (type.5).
+D:\Assignment2\Rabin2026\profile.cpp(193): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
 D:\Assignment2\Rabin2026\profile.cpp(194): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
 D:\Assignment2\Rabin2026\profile.cpp(195): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
-D:\Assignment2\Rabin2026\profile.cpp(196): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
+D:\Assignment2\Rabin2026\profile.cpp(195): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
 D:\Assignment2\Rabin2026\profile.cpp(196): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
 D:\Assignment2\Rabin2026\profile.cpp(197): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
-D:\Assignment2\Rabin2026\profile.cpp(198): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
+D:\Assignment2\Rabin2026\profile.cpp(199): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
 D:\Assignment2\Rabin2026\profile.cpp(200): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
-D:\Assignment2\Rabin2026\profile.cpp(201): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
+D:\Assignment2\Rabin2026\profile.cpp(203): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
 D:\Assignment2\Rabin2026\profile.cpp(204): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
-D:\Assignment2\Rabin2026\profile.cpp(205): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
+D:\Assignment2\Rabin2026\profile.cpp(207): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
 D:\Assignment2\Rabin2026\profile.cpp(208): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
-D:\Assignment2\Rabin2026\profile.cpp(209): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
+D:\Assignment2\Rabin2026\profile.cpp(210): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
 D:\Assignment2\Rabin2026\profile.cpp(211): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
-D:\Assignment2\Rabin2026\profile.cpp(212): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
+D:\Assignment2\Rabin2026\profile.cpp(219): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
 D:\Assignment2\Rabin2026\profile.cpp(220): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
 D:\Assignment2\Rabin2026\profile.cpp(221): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
-D:\Assignment2\Rabin2026\profile.cpp(222): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
-D:\Assignment2\Rabin2026\profile.cpp(222): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
-D:\Assignment2\Rabin2026\profile.cpp(222): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
+D:\Assignment2\Rabin2026\profile.cpp(221): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
+D:\Assignment2\Rabin2026\profile.cpp(221): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
+D:\Assignment2\Rabin2026\profile.cpp(193): warning C26482: Only index into arrays using constant expressions (bounds.2).
 D:\Assignment2\Rabin2026\profile.cpp(194): warning C26482: Only index into arrays using constant expressions (bounds.2).
+D:\Assignment2\Rabin2026\profile.cpp(194): warning C26485: Expression '(g_history[i]).szName': No array to pointer decay (bounds.3).
 D:\Assignment2\Rabin2026\profile.cpp(195): warning C26482: Only index into arrays using constant expressions (bounds.2).
-D:\Assignment2\Rabin2026\profile.cpp(195): warning C26485: Expression '(g_history[i]).szName': No array to pointer decay (bounds.3).
 D:\Assignment2\Rabin2026\profile.cpp(196): warning C26482: Only index into arrays using constant expressions (bounds.2).
 D:\Assignment2\Rabin2026\profile.cpp(197): warning C26482: Only index into arrays using constant expressions (bounds.2).
-D:\Assignment2\Rabin2026\profile.cpp(198): warning C26482: Only index into arrays using constant expressions (bounds.2).
-D:\Assignment2\Rabin2026\profile.cpp(200): warning C26482: Only index into arrays using constant expressions (bounds.2).
+D:\Assignment2\Rabin2026\profile.cpp(199): warning C26482: Only index into arrays using constant expressions (bounds.2).
+D:\Assignment2\Rabin2026\profile.cpp(203): warning C26482: Only index into arrays using constant expressions (bounds.2).
 D:\Assignment2\Rabin2026\profile.cpp(204): warning C26482: Only index into arrays using constant expressions (bounds.2).
-D:\Assignment2\Rabin2026\profile.cpp(205): warning C26482: Only index into arrays using constant expressions (bounds.2).
+D:\Assignment2\Rabin2026\profile.cpp(207): warning C26482: Only index into arrays using constant expressions (bounds.2).
 D:\Assignment2\Rabin2026\profile.cpp(208): warning C26482: Only index into arrays using constant expressions (bounds.2).
-D:\Assignment2\Rabin2026\profile.cpp(209): warning C26482: Only index into arrays using constant expressions (bounds.2).
-D:\Assignment2\Rabin2026\profile.cpp(211): warning C26482: Only index into arrays using constant expressions (bounds.2).
+D:\Assignment2\Rabin2026\profile.cpp(210): warning C26482: Only index into arrays using constant expressions (bounds.2).
+D:\Assignment2\Rabin2026\profile.cpp(219): warning C26482: Only index into arrays using constant expressions (bounds.2).
+D:\Assignment2\Rabin2026\profile.cpp(219): warning C26485: Expression '(g_history[i]).szName': No array to pointer decay (bounds.3).
 D:\Assignment2\Rabin2026\profile.cpp(220): warning C26482: Only index into arrays using constant expressions (bounds.2).
-D:\Assignment2\Rabin2026\profile.cpp(220): warning C26485: Expression '(g_history[i]).szName': No array to pointer decay (bounds.3).
 D:\Assignment2\Rabin2026\profile.cpp(221): warning C26482: Only index into arrays using constant expressions (bounds.2).
-D:\Assignment2\Rabin2026\profile.cpp(222): warning C26482: Only index into arrays using constant expressions (bounds.2).
-D:\Assignment2\Rabin2026\profile.cpp(187): warning C26494: Variable 'oldRatio' is uninitialized. Always initialize an object (type.5).
-D:\Assignment2\Rabin2026\profile.cpp(230): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
+D:\Assignment2\Rabin2026\profile.cpp(186): warning C26494: Variable 'oldRatio' is uninitialized. Always initialize an object (type.5).
+D:\Assignment2\Rabin2026\profile.cpp(228): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
+D:\Assignment2\Rabin2026\profile.cpp(229): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
 D:\Assignment2\Rabin2026\profile.cpp(231): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
 D:\Assignment2\Rabin2026\profile.cpp(232): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
 D:\Assignment2\Rabin2026\profile.cpp(233): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
-D:\Assignment2\Rabin2026\profile.cpp(234): warning C26446: Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).
-D:\Assignment2\Rabin2026\profile.cpp(227): warning C26440: Function 'GetProfileFromHistory' can be declared 'noexcept' (f.6).
-D:\Assignment2\Rabin2026\profile.cpp(227): warning C26429: Symbol 'max' is never tested for nullness, it can be marked as not_null (f.23).
-D:\Assignment2\Rabin2026\profile.cpp(227): warning C26429: Symbol 'min' is never tested for nullness, it can be marked as not_null (f.23).
-D:\Assignment2\Rabin2026\profile.cpp(227): warning C26429: Symbol 'ave' is never tested for nullness, it can be marked as not_null (f.23).
-D:\Assignment2\Rabin2026\profile.cpp(230): warning C26482: Only index into arrays using constant expressions (bounds.2).
+D:\Assignment2\Rabin2026\profile.cpp(226): warning C26440: Function 'GetProfileFromHistory' can be declared 'noexcept' (f.6).
+D:\Assignment2\Rabin2026\profile.cpp(228): warning C26482: Only index into arrays using constant expressions (bounds.2).
+D:\Assignment2\Rabin2026\profile.cpp(229): warning C26482: Only index into arrays using constant expressions (bounds.2).
+D:\Assignment2\Rabin2026\profile.cpp(229): warning C26485: Expression '(g_history[i]).szName': No array to pointer decay (bounds.3).
 D:\Assignment2\Rabin2026\profile.cpp(231): warning C26482: Only index into arrays using constant expressions (bounds.2).
-D:\Assignment2\Rabin2026\profile.cpp(231): warning C26485: Expression '(g_history[i]).szName': No array to pointer decay (bounds.3).
-D:\Assignment2\Rabin2026\profile.cpp(232): warning C26482: Only index into arrays using constant expressions (bounds.2).
-D:\Assignment2\Rabin2026\profile.cpp(233): warning C26482: Only index into arrays using constant expressions (bounds.2).
-D:\Assignment2\Rabin2026\profile.cpp(234): warning C26482: Only index into arrays using constant expressions (bounds.2).
 D:\Assignment2\Rabin2026\Rabin2026.cpp(9): warning C26440: Function 'input' can be declared 'noexcept' (f.6).
 D:\Assignment2\Rabin2026\Rabin2026.cpp(17): warning C26496: The variable 'exitGame' does not change after construction, mark it as const (con.4).

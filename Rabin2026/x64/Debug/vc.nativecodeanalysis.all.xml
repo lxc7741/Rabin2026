@@ -561,8 +561,21 @@
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
+      <LINE>154</LINE>
+      <COLUMN>41</COLUMN>
+    </SFA>
+    <DEFECTCODE>26446</DEFECTCODE>
+    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
+    <FUNCTION>ProfileDumpOutputToBuffer</FUNCTION>
+    <DECORATED>?ProfileDumpOutputToBuffer@@YAXXZ</DECORATED>
+    <FUNCLINE>128</FUNCLINE>
+    <PATH></PATH>
+  </DEFECT><DEFECT>
+    <SFA>
+      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
+      <FILENAME>profile.cpp</FILENAME>
       <LINE>156</LINE>
-      <COLUMN>41</COLUMN>
+      <COLUMN>45</COLUMN>
     </SFA>
     <DEFECTCODE>26446</DEFECTCODE>
     <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
@@ -574,20 +587,7 @@
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>157</LINE>
-      <COLUMN>41</COLUMN>
-    </SFA>
-    <DEFECTCODE>26446</DEFECTCODE>
-    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
-    <FUNCTION>ProfileDumpOutputToBuffer</FUNCTION>
-    <DECORATED>?ProfileDumpOutputToBuffer@@YAXXZ</DECORATED>
-    <FUNCLINE>128</FUNCLINE>
-    <PATH></PATH>
-  </DEFECT><DEFECT>
-    <SFA>
-      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
-      <FILENAME>profile.cpp</FILENAME>
-      <LINE>163</LINE>
+      <LINE>162</LINE>
       <COLUMN>39</COLUMN>
     </SFA>
     <DEFECTCODE>26446</DEFECTCODE>
@@ -600,7 +600,7 @@
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>165</LINE>
+      <LINE>164</LINE>
       <COLUMN>40</COLUMN>
     </SFA>
     <DEFECTCODE>26446</DEFECTCODE>
@@ -613,7 +613,7 @@
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>166</LINE>
+      <LINE>165</LINE>
       <COLUMN>44</COLUMN>
     </SFA>
     <DEFECTCODE>26446</DEFECTCODE>
@@ -626,7 +626,7 @@
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>180</LINE>
+      <LINE>179</LINE>
       <COLUMN>23</COLUMN>
     </SFA>
     <DEFECTCODE>26446</DEFECTCODE>
@@ -691,7 +691,7 @@
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>156</LINE>
+      <LINE>154</LINE>
       <COLUMN>29</COLUMN>
     </SFA>
     <DEFECTCODE>26482</DEFECTCODE>
@@ -704,7 +704,7 @@
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>156</LINE>
+      <LINE>154</LINE>
       <COLUMN>29</COLUMN>
     </SFA>
     <DEFECTCODE>26485</DEFECTCODE>
@@ -717,8 +717,8 @@
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>157</LINE>
-      <COLUMN>29</COLUMN>
+      <LINE>156</LINE>
+      <COLUMN>12</COLUMN>
     </SFA>
     <DEFECTCODE>26482</DEFECTCODE>
     <DESCRIPTION>Only index into arrays using constant expressions (bounds.2).</DESCRIPTION>
@@ -730,11 +730,24 @@
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>157</LINE>
-      <COLUMN>29</COLUMN>
+      <LINE>156</LINE>
+      <COLUMN>12</COLUMN>
     </SFA>
     <DEFECTCODE>26485</DEFECTCODE>
     <DESCRIPTION>Expression '(g_samples[i]).szName': No array to pointer decay (bounds.3).</DESCRIPTION>
+    <FUNCTION>ProfileDumpOutputToBuffer</FUNCTION>
+    <DECORATED>?ProfileDumpOutputToBuffer@@YAXXZ</DECORATED>
+    <FUNCLINE>128</FUNCLINE>
+    <PATH></PATH>
+  </DEFECT><DEFECT>
+    <SFA>
+      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
+      <FILENAME>profile.cpp</FILENAME>
+      <LINE>159</LINE>
+      <COLUMN>15</COLUMN>
+    </SFA>
+    <DEFECTCODE>26485</DEFECTCODE>
+    <DESCRIPTION>Expression 'ave': No array to pointer decay (bounds.3).</DESCRIPTION>
     <FUNCTION>ProfileDumpOutputToBuffer</FUNCTION>
     <DECORATED>?ProfileDumpOutputToBuffer@@YAXXZ</DECORATED>
     <FUNCLINE>128</FUNCLINE>
@@ -747,7 +760,7 @@
       <COLUMN>15</COLUMN>
     </SFA>
     <DEFECTCODE>26485</DEFECTCODE>
-    <DESCRIPTION>Expression 'ave': No array to pointer decay (bounds.3).</DESCRIPTION>
+    <DESCRIPTION>Expression 'min': No array to pointer decay (bounds.3).</DESCRIPTION>
     <FUNCTION>ProfileDumpOutputToBuffer</FUNCTION>
     <DECORATED>?ProfileDumpOutputToBuffer@@YAXXZ</DECORATED>
     <FUNCLINE>128</FUNCLINE>
@@ -760,7 +773,7 @@
       <COLUMN>15</COLUMN>
     </SFA>
     <DEFECTCODE>26485</DEFECTCODE>
-    <DESCRIPTION>Expression 'min': No array to pointer decay (bounds.3).</DESCRIPTION>
+    <DESCRIPTION>Expression 'max': No array to pointer decay (bounds.3).</DESCRIPTION>
     <FUNCTION>ProfileDumpOutputToBuffer</FUNCTION>
     <DECORATED>?ProfileDumpOutputToBuffer@@YAXXZ</DECORATED>
     <FUNCLINE>128</FUNCLINE>
@@ -773,19 +786,6 @@
       <COLUMN>15</COLUMN>
     </SFA>
     <DEFECTCODE>26485</DEFECTCODE>
-    <DESCRIPTION>Expression 'max': No array to pointer decay (bounds.3).</DESCRIPTION>
-    <FUNCTION>ProfileDumpOutputToBuffer</FUNCTION>
-    <DECORATED>?ProfileDumpOutputToBuffer@@YAXXZ</DECORATED>
-    <FUNCLINE>128</FUNCLINE>
-    <PATH></PATH>
-  </DEFECT><DEFECT>
-    <SFA>
-      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
-      <FILENAME>profile.cpp</FILENAME>
-      <LINE>163</LINE>
-      <COLUMN>15</COLUMN>
-    </SFA>
-    <DEFECTCODE>26485</DEFECTCODE>
     <DESCRIPTION>Expression 'num': No array to pointer decay (bounds.3).</DESCRIPTION>
     <FUNCTION>ProfileDumpOutputToBuffer</FUNCTION>
     <DECORATED>?ProfileDumpOutputToBuffer@@YAXXZ</DECORATED>
@@ -795,7 +795,7 @@
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>163</LINE>
+      <LINE>162</LINE>
       <COLUMN>15</COLUMN>
     </SFA>
     <DEFECTCODE>26482</DEFECTCODE>
@@ -808,7 +808,7 @@
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>165</LINE>
+      <LINE>164</LINE>
       <COLUMN>14</COLUMN>
     </SFA>
     <DEFECTCODE>26485</DEFECTCODE>
@@ -821,7 +821,7 @@
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>165</LINE>
+      <LINE>164</LINE>
       <COLUMN>14</COLUMN>
     </SFA>
     <DEFECTCODE>26482</DEFECTCODE>
@@ -834,7 +834,7 @@
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>165</LINE>
+      <LINE>164</LINE>
       <COLUMN>14</COLUMN>
     </SFA>
     <DEFECTCODE>26485</DEFECTCODE>
@@ -847,7 +847,7 @@
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>166</LINE>
+      <LINE>165</LINE>
       <COLUMN>31</COLUMN>
     </SFA>
     <DEFECTCODE>26482</DEFECTCODE>
@@ -860,7 +860,7 @@
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>167</LINE>
+      <LINE>166</LINE>
       <COLUMN>19</COLUMN>
     </SFA>
     <DEFECTCODE>26485</DEFECTCODE>
@@ -873,7 +873,7 @@
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>167</LINE>
+      <LINE>166</LINE>
       <COLUMN>19</COLUMN>
     </SFA>
     <DEFECTCODE>26485</DEFECTCODE>
@@ -886,7 +886,7 @@
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>168</LINE>
+      <LINE>167</LINE>
       <COLUMN>18</COLUMN>
     </SFA>
     <DEFECTCODE>26485</DEFECTCODE>
@@ -899,7 +899,7 @@
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>168</LINE>
+      <LINE>167</LINE>
       <COLUMN>18</COLUMN>
     </SFA>
     <DEFECTCODE>26485</DEFECTCODE>
@@ -912,7 +912,7 @@
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>171</LINE>
+      <LINE>170</LINE>
       <COLUMN>15</COLUMN>
     </SFA>
     <DEFECTCODE>26485</DEFECTCODE>
@@ -925,7 +925,7 @@
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>171</LINE>
+      <LINE>170</LINE>
       <COLUMN>15</COLUMN>
     </SFA>
     <DEFECTCODE>26485</DEFECTCODE>
@@ -938,7 +938,7 @@
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>171</LINE>
+      <LINE>170</LINE>
       <COLUMN>15</COLUMN>
     </SFA>
     <DEFECTCODE>26485</DEFECTCODE>
@@ -951,7 +951,7 @@
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>171</LINE>
+      <LINE>170</LINE>
       <COLUMN>15</COLUMN>
     </SFA>
     <DEFECTCODE>26485</DEFECTCODE>
@@ -964,7 +964,7 @@
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>171</LINE>
+      <LINE>170</LINE>
       <COLUMN>15</COLUMN>
     </SFA>
     <DEFECTCODE>26485</DEFECTCODE>
@@ -977,7 +977,7 @@
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>171</LINE>
+      <LINE>170</LINE>
       <COLUMN>15</COLUMN>
     </SFA>
     <DEFECTCODE>26485</DEFECTCODE>
@@ -990,7 +990,7 @@
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>173</LINE>
+      <LINE>172</LINE>
       <COLUMN>16</COLUMN>
     </SFA>
     <DEFECTCODE>26485</DEFECTCODE>
@@ -1003,7 +1003,7 @@
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>180</LINE>
+      <LINE>179</LINE>
       <COLUMN>32</COLUMN>
     </SFA>
     <DEFECTCODE>26482</DEFECTCODE>
@@ -1033,22 +1033,6 @@
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
       <LINE>142</LINE>
-      <COLUMN>22</COLUMN>
-    </SFA>
-    <DEFECTCODE>26494</DEFECTCODE>
-    <DESCRIPTION>Variable 'min' is uninitialized. Always initialize an object (type.5).</DESCRIPTION>
-    <FUNCTION>ProfileDumpOutputToBuffer</FUNCTION>
-    <DECORATED>?ProfileDumpOutputToBuffer@@YAXXZ</DECORATED>
-    <FUNCLINE>128</FUNCLINE>
-    <ADDITIONALINFO>
-      <targetSymbol>min</targetSymbol>
-    </ADDITIONALINFO>
-    <PATH></PATH>
-  </DEFECT><DEFECT>
-    <SFA>
-      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
-      <FILENAME>profile.cpp</FILENAME>
-      <LINE>142</LINE>
       <COLUMN>31</COLUMN>
     </SFA>
     <DEFECTCODE>26494</DEFECTCODE>
@@ -1058,6 +1042,22 @@
     <FUNCLINE>128</FUNCLINE>
     <ADDITIONALINFO>
       <targetSymbol>max</targetSymbol>
+    </ADDITIONALINFO>
+    <PATH></PATH>
+  </DEFECT><DEFECT>
+    <SFA>
+      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
+      <FILENAME>profile.cpp</FILENAME>
+      <LINE>142</LINE>
+      <COLUMN>22</COLUMN>
+    </SFA>
+    <DEFECTCODE>26494</DEFECTCODE>
+    <DESCRIPTION>Variable 'min' is uninitialized. Always initialize an object (type.5).</DESCRIPTION>
+    <FUNCTION>ProfileDumpOutputToBuffer</FUNCTION>
+    <DECORATED>?ProfileDumpOutputToBuffer@@YAXXZ</DECORATED>
+    <FUNCLINE>128</FUNCLINE>
+    <ADDITIONALINFO>
+      <targetSymbol>min</targetSymbol>
     </ADDITIONALINFO>
     <PATH></PATH>
   </DEFECT><DEFECT>
@@ -1129,54 +1129,6 @@
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
       <LINE>140</LINE>
-      <COLUMN>57</COLUMN>
-    </SFA>
-    <DEFECTCODE>26494</DEFECTCODE>
-    <DESCRIPTION>Variable 'maxTime' is uninitialized. Always initialize an object (type.5).</DESCRIPTION>
-    <FUNCTION>ProfileDumpOutputToBuffer</FUNCTION>
-    <DECORATED>?ProfileDumpOutputToBuffer@@YAXXZ</DECORATED>
-    <FUNCLINE>128</FUNCLINE>
-    <ADDITIONALINFO>
-      <targetSymbol>maxTime</targetSymbol>
-    </ADDITIONALINFO>
-    <PATH></PATH>
-  </DEFECT><DEFECT>
-    <SFA>
-      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
-      <FILENAME>profile.cpp</FILENAME>
-      <LINE>140</LINE>
-      <COLUMN>48</COLUMN>
-    </SFA>
-    <DEFECTCODE>26494</DEFECTCODE>
-    <DESCRIPTION>Variable 'minTime' is uninitialized. Always initialize an object (type.5).</DESCRIPTION>
-    <FUNCTION>ProfileDumpOutputToBuffer</FUNCTION>
-    <DECORATED>?ProfileDumpOutputToBuffer@@YAXXZ</DECORATED>
-    <FUNCLINE>128</FUNCLINE>
-    <ADDITIONALINFO>
-      <targetSymbol>minTime</targetSymbol>
-    </ADDITIONALINFO>
-    <PATH></PATH>
-  </DEFECT><DEFECT>
-    <SFA>
-      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
-      <FILENAME>profile.cpp</FILENAME>
-      <LINE>140</LINE>
-      <COLUMN>39</COLUMN>
-    </SFA>
-    <DEFECTCODE>26494</DEFECTCODE>
-    <DESCRIPTION>Variable 'aveTime' is uninitialized. Always initialize an object (type.5).</DESCRIPTION>
-    <FUNCTION>ProfileDumpOutputToBuffer</FUNCTION>
-    <DECORATED>?ProfileDumpOutputToBuffer@@YAXXZ</DECORATED>
-    <FUNCLINE>128</FUNCLINE>
-    <ADDITIONALINFO>
-      <targetSymbol>aveTime</targetSymbol>
-    </ADDITIONALINFO>
-    <PATH></PATH>
-  </DEFECT><DEFECT>
-    <SFA>
-      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
-      <FILENAME>profile.cpp</FILENAME>
-      <LINE>140</LINE>
       <COLUMN>26</COLUMN>
     </SFA>
     <DEFECTCODE>26494</DEFECTCODE>
@@ -1208,469 +1160,469 @@
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>194</LINE>
+      <LINE>193</LINE>
       <COLUMN>48</COLUMN>
     </SFA>
     <DEFECTCODE>26446</DEFECTCODE>
     <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
     <FUNCTION>StoreProfileInHistory</FUNCTION>
     <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
-    <PATH></PATH>
-  </DEFECT><DEFECT>
-    <SFA>
-      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
-      <FILENAME>profile.cpp</FILENAME>
-      <LINE>195</LINE>
-      <COLUMN>29</COLUMN>
-    </SFA>
-    <DEFECTCODE>26446</DEFECTCODE>
-    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
-    <FUNCTION>StoreProfileInHistory</FUNCTION>
-    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
-    <PATH></PATH>
-  </DEFECT><DEFECT>
-    <SFA>
-      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
-      <FILENAME>profile.cpp</FILENAME>
-      <LINE>196</LINE>
-      <COLUMN>23</COLUMN>
-    </SFA>
-    <DEFECTCODE>26446</DEFECTCODE>
-    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
-    <FUNCTION>StoreProfileInHistory</FUNCTION>
-    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
-    <PATH></PATH>
-  </DEFECT><DEFECT>
-    <SFA>
-      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
-      <FILENAME>profile.cpp</FILENAME>
-      <LINE>196</LINE>
-      <COLUMN>44</COLUMN>
-    </SFA>
-    <DEFECTCODE>26446</DEFECTCODE>
-    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
-    <FUNCTION>StoreProfileInHistory</FUNCTION>
-    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
-    <PATH></PATH>
-  </DEFECT><DEFECT>
-    <SFA>
-      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
-      <FILENAME>profile.cpp</FILENAME>
-      <LINE>197</LINE>
-      <COLUMN>36</COLUMN>
-    </SFA>
-    <DEFECTCODE>26446</DEFECTCODE>
-    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
-    <FUNCTION>StoreProfileInHistory</FUNCTION>
-    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
-    <PATH></PATH>
-  </DEFECT><DEFECT>
-    <SFA>
-      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
-      <FILENAME>profile.cpp</FILENAME>
-      <LINE>198</LINE>
-      <COLUMN>27</COLUMN>
-    </SFA>
-    <DEFECTCODE>26446</DEFECTCODE>
-    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
-    <FUNCTION>StoreProfileInHistory</FUNCTION>
-    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
-    <PATH></PATH>
-  </DEFECT><DEFECT>
-    <SFA>
-      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
-      <FILENAME>profile.cpp</FILENAME>
-      <LINE>200</LINE>
-      <COLUMN>27</COLUMN>
-    </SFA>
-    <DEFECTCODE>26446</DEFECTCODE>
-    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
-    <FUNCTION>StoreProfileInHistory</FUNCTION>
-    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
-    <PATH></PATH>
-  </DEFECT><DEFECT>
-    <SFA>
-      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
-      <FILENAME>profile.cpp</FILENAME>
-      <LINE>201</LINE>
-      <COLUMN>32</COLUMN>
-    </SFA>
-    <DEFECTCODE>26446</DEFECTCODE>
-    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
-    <FUNCTION>StoreProfileInHistory</FUNCTION>
-    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
-    <PATH></PATH>
-  </DEFECT><DEFECT>
-    <SFA>
-      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
-      <FILENAME>profile.cpp</FILENAME>
-      <LINE>204</LINE>
-      <COLUMN>26</COLUMN>
-    </SFA>
-    <DEFECTCODE>26446</DEFECTCODE>
-    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
-    <FUNCTION>StoreProfileInHistory</FUNCTION>
-    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
-    <PATH></PATH>
-  </DEFECT><DEFECT>
-    <SFA>
-      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
-      <FILENAME>profile.cpp</FILENAME>
-      <LINE>205</LINE>
-      <COLUMN>27</COLUMN>
-    </SFA>
-    <DEFECTCODE>26446</DEFECTCODE>
-    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
-    <FUNCTION>StoreProfileInHistory</FUNCTION>
-    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
-    <PATH></PATH>
-  </DEFECT><DEFECT>
-    <SFA>
-      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
-      <FILENAME>profile.cpp</FILENAME>
-      <LINE>208</LINE>
-      <COLUMN>36</COLUMN>
-    </SFA>
-    <DEFECTCODE>26446</DEFECTCODE>
-    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
-    <FUNCTION>StoreProfileInHistory</FUNCTION>
-    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
-    <PATH></PATH>
-  </DEFECT><DEFECT>
-    <SFA>
-      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
-      <FILENAME>profile.cpp</FILENAME>
-      <LINE>209</LINE>
-      <COLUMN>27</COLUMN>
-    </SFA>
-    <DEFECTCODE>26446</DEFECTCODE>
-    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
-    <FUNCTION>StoreProfileInHistory</FUNCTION>
-    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
-    <PATH></PATH>
-  </DEFECT><DEFECT>
-    <SFA>
-      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
-      <FILENAME>profile.cpp</FILENAME>
-      <LINE>211</LINE>
-      <COLUMN>27</COLUMN>
-    </SFA>
-    <DEFECTCODE>26446</DEFECTCODE>
-    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
-    <FUNCTION>StoreProfileInHistory</FUNCTION>
-    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
-    <PATH></PATH>
-  </DEFECT><DEFECT>
-    <SFA>
-      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
-      <FILENAME>profile.cpp</FILENAME>
-      <LINE>212</LINE>
-      <COLUMN>32</COLUMN>
-    </SFA>
-    <DEFECTCODE>26446</DEFECTCODE>
-    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
-    <FUNCTION>StoreProfileInHistory</FUNCTION>
-    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
-    <PATH></PATH>
-  </DEFECT><DEFECT>
-    <SFA>
-      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
-      <FILENAME>profile.cpp</FILENAME>
-      <LINE>220</LINE>
-      <COLUMN>26</COLUMN>
-    </SFA>
-    <DEFECTCODE>26446</DEFECTCODE>
-    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
-    <FUNCTION>StoreProfileInHistory</FUNCTION>
-    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
-    <PATH></PATH>
-  </DEFECT><DEFECT>
-    <SFA>
-      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
-      <FILENAME>profile.cpp</FILENAME>
-      <LINE>221</LINE>
-      <COLUMN>19</COLUMN>
-    </SFA>
-    <DEFECTCODE>26446</DEFECTCODE>
-    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
-    <FUNCTION>StoreProfileInHistory</FUNCTION>
-    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
-    <PATH></PATH>
-  </DEFECT><DEFECT>
-    <SFA>
-      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
-      <FILENAME>profile.cpp</FILENAME>
-      <LINE>222</LINE>
-      <COLUMN>19</COLUMN>
-    </SFA>
-    <DEFECTCODE>26446</DEFECTCODE>
-    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
-    <FUNCTION>StoreProfileInHistory</FUNCTION>
-    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
-    <PATH></PATH>
-  </DEFECT><DEFECT>
-    <SFA>
-      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
-      <FILENAME>profile.cpp</FILENAME>
-      <LINE>222</LINE>
-      <COLUMN>39</COLUMN>
-    </SFA>
-    <DEFECTCODE>26446</DEFECTCODE>
-    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
-    <FUNCTION>StoreProfileInHistory</FUNCTION>
-    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
-    <PATH></PATH>
-  </DEFECT><DEFECT>
-    <SFA>
-      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
-      <FILENAME>profile.cpp</FILENAME>
-      <LINE>222</LINE>
-      <COLUMN>59</COLUMN>
-    </SFA>
-    <DEFECTCODE>26446</DEFECTCODE>
-    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
-    <FUNCTION>StoreProfileInHistory</FUNCTION>
-    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
+    <FUNCLINE>184</FUNCLINE>
     <PATH></PATH>
   </DEFECT><DEFECT>
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
       <LINE>194</LINE>
-      <COLUMN>57</COLUMN>
+      <COLUMN>29</COLUMN>
     </SFA>
-    <DEFECTCODE>26482</DEFECTCODE>
-    <DESCRIPTION>Only index into arrays using constant expressions (bounds.2).</DESCRIPTION>
+    <DEFECTCODE>26446</DEFECTCODE>
+    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
     <FUNCTION>StoreProfileInHistory</FUNCTION>
     <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
+    <FUNCLINE>184</FUNCLINE>
     <PATH></PATH>
   </DEFECT><DEFECT>
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
       <LINE>195</LINE>
-      <COLUMN>17</COLUMN>
+      <COLUMN>23</COLUMN>
     </SFA>
-    <DEFECTCODE>26482</DEFECTCODE>
-    <DESCRIPTION>Only index into arrays using constant expressions (bounds.2).</DESCRIPTION>
+    <DEFECTCODE>26446</DEFECTCODE>
+    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
     <FUNCTION>StoreProfileInHistory</FUNCTION>
     <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
+    <FUNCLINE>184</FUNCLINE>
     <PATH></PATH>
   </DEFECT><DEFECT>
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
       <LINE>195</LINE>
-      <COLUMN>17</COLUMN>
+      <COLUMN>44</COLUMN>
     </SFA>
-    <DEFECTCODE>26485</DEFECTCODE>
-    <DESCRIPTION>Expression '(g_history[i]).szName': No array to pointer decay (bounds.3).</DESCRIPTION>
+    <DEFECTCODE>26446</DEFECTCODE>
+    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
     <FUNCTION>StoreProfileInHistory</FUNCTION>
     <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
+    <FUNCLINE>184</FUNCLINE>
     <PATH></PATH>
   </DEFECT><DEFECT>
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
       <LINE>196</LINE>
-      <COLUMN>30</COLUMN>
+      <COLUMN>36</COLUMN>
     </SFA>
-    <DEFECTCODE>26482</DEFECTCODE>
-    <DESCRIPTION>Only index into arrays using constant expressions (bounds.2).</DESCRIPTION>
+    <DEFECTCODE>26446</DEFECTCODE>
+    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
     <FUNCTION>StoreProfileInHistory</FUNCTION>
     <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
+    <FUNCLINE>184</FUNCLINE>
     <PATH></PATH>
   </DEFECT><DEFECT>
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
       <LINE>197</LINE>
-      <COLUMN>23</COLUMN>
+      <COLUMN>27</COLUMN>
     </SFA>
-    <DEFECTCODE>26482</DEFECTCODE>
-    <DESCRIPTION>Only index into arrays using constant expressions (bounds.2).</DESCRIPTION>
+    <DEFECTCODE>26446</DEFECTCODE>
+    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
     <FUNCTION>StoreProfileInHistory</FUNCTION>
     <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
+    <FUNCLINE>184</FUNCLINE>
     <PATH></PATH>
   </DEFECT><DEFECT>
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>198</LINE>
-      <COLUMN>34</COLUMN>
+      <LINE>199</LINE>
+      <COLUMN>27</COLUMN>
     </SFA>
-    <DEFECTCODE>26482</DEFECTCODE>
-    <DESCRIPTION>Only index into arrays using constant expressions (bounds.2).</DESCRIPTION>
+    <DEFECTCODE>26446</DEFECTCODE>
+    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
     <FUNCTION>StoreProfileInHistory</FUNCTION>
     <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
+    <FUNCLINE>184</FUNCLINE>
     <PATH></PATH>
   </DEFECT><DEFECT>
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
       <LINE>200</LINE>
-      <COLUMN>34</COLUMN>
+      <COLUMN>32</COLUMN>
     </SFA>
-    <DEFECTCODE>26482</DEFECTCODE>
-    <DESCRIPTION>Only index into arrays using constant expressions (bounds.2).</DESCRIPTION>
+    <DEFECTCODE>26446</DEFECTCODE>
+    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
     <FUNCTION>StoreProfileInHistory</FUNCTION>
     <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
+    <FUNCLINE>184</FUNCLINE>
+    <PATH></PATH>
+  </DEFECT><DEFECT>
+    <SFA>
+      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
+      <FILENAME>profile.cpp</FILENAME>
+      <LINE>203</LINE>
+      <COLUMN>26</COLUMN>
+    </SFA>
+    <DEFECTCODE>26446</DEFECTCODE>
+    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
+    <FUNCTION>StoreProfileInHistory</FUNCTION>
+    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
+    <FUNCLINE>184</FUNCLINE>
     <PATH></PATH>
   </DEFECT><DEFECT>
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
       <LINE>204</LINE>
-      <COLUMN>33</COLUMN>
+      <COLUMN>27</COLUMN>
     </SFA>
-    <DEFECTCODE>26482</DEFECTCODE>
-    <DESCRIPTION>Only index into arrays using constant expressions (bounds.2).</DESCRIPTION>
+    <DEFECTCODE>26446</DEFECTCODE>
+    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
     <FUNCTION>StoreProfileInHistory</FUNCTION>
     <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
+    <FUNCLINE>184</FUNCLINE>
     <PATH></PATH>
   </DEFECT><DEFECT>
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>205</LINE>
-      <COLUMN>34</COLUMN>
+      <LINE>207</LINE>
+      <COLUMN>36</COLUMN>
     </SFA>
-    <DEFECTCODE>26482</DEFECTCODE>
-    <DESCRIPTION>Only index into arrays using constant expressions (bounds.2).</DESCRIPTION>
+    <DEFECTCODE>26446</DEFECTCODE>
+    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
     <FUNCTION>StoreProfileInHistory</FUNCTION>
     <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
+    <FUNCLINE>184</FUNCLINE>
     <PATH></PATH>
   </DEFECT><DEFECT>
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
       <LINE>208</LINE>
-      <COLUMN>23</COLUMN>
+      <COLUMN>27</COLUMN>
     </SFA>
-    <DEFECTCODE>26482</DEFECTCODE>
-    <DESCRIPTION>Only index into arrays using constant expressions (bounds.2).</DESCRIPTION>
+    <DEFECTCODE>26446</DEFECTCODE>
+    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
     <FUNCTION>StoreProfileInHistory</FUNCTION>
     <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
+    <FUNCLINE>184</FUNCLINE>
     <PATH></PATH>
   </DEFECT><DEFECT>
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>209</LINE>
-      <COLUMN>34</COLUMN>
+      <LINE>210</LINE>
+      <COLUMN>27</COLUMN>
     </SFA>
-    <DEFECTCODE>26482</DEFECTCODE>
-    <DESCRIPTION>Only index into arrays using constant expressions (bounds.2).</DESCRIPTION>
+    <DEFECTCODE>26446</DEFECTCODE>
+    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
     <FUNCTION>StoreProfileInHistory</FUNCTION>
     <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
+    <FUNCLINE>184</FUNCLINE>
     <PATH></PATH>
   </DEFECT><DEFECT>
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
       <LINE>211</LINE>
-      <COLUMN>34</COLUMN>
+      <COLUMN>32</COLUMN>
     </SFA>
-    <DEFECTCODE>26482</DEFECTCODE>
-    <DESCRIPTION>Only index into arrays using constant expressions (bounds.2).</DESCRIPTION>
+    <DEFECTCODE>26446</DEFECTCODE>
+    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
     <FUNCTION>StoreProfileInHistory</FUNCTION>
     <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
+    <FUNCLINE>184</FUNCLINE>
+    <PATH></PATH>
+  </DEFECT><DEFECT>
+    <SFA>
+      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
+      <FILENAME>profile.cpp</FILENAME>
+      <LINE>219</LINE>
+      <COLUMN>26</COLUMN>
+    </SFA>
+    <DEFECTCODE>26446</DEFECTCODE>
+    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
+    <FUNCTION>StoreProfileInHistory</FUNCTION>
+    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
+    <FUNCLINE>184</FUNCLINE>
     <PATH></PATH>
   </DEFECT><DEFECT>
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
       <LINE>220</LINE>
-      <COLUMN>14</COLUMN>
+      <COLUMN>19</COLUMN>
     </SFA>
-    <DEFECTCODE>26482</DEFECTCODE>
-    <DESCRIPTION>Only index into arrays using constant expressions (bounds.2).</DESCRIPTION>
+    <DEFECTCODE>26446</DEFECTCODE>
+    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
     <FUNCTION>StoreProfileInHistory</FUNCTION>
     <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
-    <PATH></PATH>
-  </DEFECT><DEFECT>
-    <SFA>
-      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
-      <FILENAME>profile.cpp</FILENAME>
-      <LINE>220</LINE>
-      <COLUMN>14</COLUMN>
-    </SFA>
-    <DEFECTCODE>26485</DEFECTCODE>
-    <DESCRIPTION>Expression '(g_history[i]).szName': No array to pointer decay (bounds.3).</DESCRIPTION>
-    <FUNCTION>StoreProfileInHistory</FUNCTION>
-    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
+    <FUNCLINE>184</FUNCLINE>
     <PATH></PATH>
   </DEFECT><DEFECT>
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
       <LINE>221</LINE>
+      <COLUMN>19</COLUMN>
+    </SFA>
+    <DEFECTCODE>26446</DEFECTCODE>
+    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
+    <FUNCTION>StoreProfileInHistory</FUNCTION>
+    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
+    <FUNCLINE>184</FUNCLINE>
+    <PATH></PATH>
+  </DEFECT><DEFECT>
+    <SFA>
+      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
+      <FILENAME>profile.cpp</FILENAME>
+      <LINE>221</LINE>
+      <COLUMN>39</COLUMN>
+    </SFA>
+    <DEFECTCODE>26446</DEFECTCODE>
+    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
+    <FUNCTION>StoreProfileInHistory</FUNCTION>
+    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
+    <FUNCLINE>184</FUNCLINE>
+    <PATH></PATH>
+  </DEFECT><DEFECT>
+    <SFA>
+      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
+      <FILENAME>profile.cpp</FILENAME>
+      <LINE>221</LINE>
+      <COLUMN>59</COLUMN>
+    </SFA>
+    <DEFECTCODE>26446</DEFECTCODE>
+    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
+    <FUNCTION>StoreProfileInHistory</FUNCTION>
+    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
+    <FUNCLINE>184</FUNCLINE>
+    <PATH></PATH>
+  </DEFECT><DEFECT>
+    <SFA>
+      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
+      <FILENAME>profile.cpp</FILENAME>
+      <LINE>193</LINE>
+      <COLUMN>57</COLUMN>
+    </SFA>
+    <DEFECTCODE>26482</DEFECTCODE>
+    <DESCRIPTION>Only index into arrays using constant expressions (bounds.2).</DESCRIPTION>
+    <FUNCTION>StoreProfileInHistory</FUNCTION>
+    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
+    <FUNCLINE>184</FUNCLINE>
+    <PATH></PATH>
+  </DEFECT><DEFECT>
+    <SFA>
+      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
+      <FILENAME>profile.cpp</FILENAME>
+      <LINE>194</LINE>
+      <COLUMN>17</COLUMN>
+    </SFA>
+    <DEFECTCODE>26482</DEFECTCODE>
+    <DESCRIPTION>Only index into arrays using constant expressions (bounds.2).</DESCRIPTION>
+    <FUNCTION>StoreProfileInHistory</FUNCTION>
+    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
+    <FUNCLINE>184</FUNCLINE>
+    <PATH></PATH>
+  </DEFECT><DEFECT>
+    <SFA>
+      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
+      <FILENAME>profile.cpp</FILENAME>
+      <LINE>194</LINE>
+      <COLUMN>17</COLUMN>
+    </SFA>
+    <DEFECTCODE>26485</DEFECTCODE>
+    <DESCRIPTION>Expression '(g_history[i]).szName': No array to pointer decay (bounds.3).</DESCRIPTION>
+    <FUNCTION>StoreProfileInHistory</FUNCTION>
+    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
+    <FUNCLINE>184</FUNCLINE>
+    <PATH></PATH>
+  </DEFECT><DEFECT>
+    <SFA>
+      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
+      <FILENAME>profile.cpp</FILENAME>
+      <LINE>195</LINE>
+      <COLUMN>30</COLUMN>
+    </SFA>
+    <DEFECTCODE>26482</DEFECTCODE>
+    <DESCRIPTION>Only index into arrays using constant expressions (bounds.2).</DESCRIPTION>
+    <FUNCTION>StoreProfileInHistory</FUNCTION>
+    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
+    <FUNCLINE>184</FUNCLINE>
+    <PATH></PATH>
+  </DEFECT><DEFECT>
+    <SFA>
+      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
+      <FILENAME>profile.cpp</FILENAME>
+      <LINE>196</LINE>
+      <COLUMN>23</COLUMN>
+    </SFA>
+    <DEFECTCODE>26482</DEFECTCODE>
+    <DESCRIPTION>Only index into arrays using constant expressions (bounds.2).</DESCRIPTION>
+    <FUNCTION>StoreProfileInHistory</FUNCTION>
+    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
+    <FUNCLINE>184</FUNCLINE>
+    <PATH></PATH>
+  </DEFECT><DEFECT>
+    <SFA>
+      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
+      <FILENAME>profile.cpp</FILENAME>
+      <LINE>197</LINE>
+      <COLUMN>34</COLUMN>
+    </SFA>
+    <DEFECTCODE>26482</DEFECTCODE>
+    <DESCRIPTION>Only index into arrays using constant expressions (bounds.2).</DESCRIPTION>
+    <FUNCTION>StoreProfileInHistory</FUNCTION>
+    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
+    <FUNCLINE>184</FUNCLINE>
+    <PATH></PATH>
+  </DEFECT><DEFECT>
+    <SFA>
+      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
+      <FILENAME>profile.cpp</FILENAME>
+      <LINE>199</LINE>
+      <COLUMN>34</COLUMN>
+    </SFA>
+    <DEFECTCODE>26482</DEFECTCODE>
+    <DESCRIPTION>Only index into arrays using constant expressions (bounds.2).</DESCRIPTION>
+    <FUNCTION>StoreProfileInHistory</FUNCTION>
+    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
+    <FUNCLINE>184</FUNCLINE>
+    <PATH></PATH>
+  </DEFECT><DEFECT>
+    <SFA>
+      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
+      <FILENAME>profile.cpp</FILENAME>
+      <LINE>203</LINE>
+      <COLUMN>33</COLUMN>
+    </SFA>
+    <DEFECTCODE>26482</DEFECTCODE>
+    <DESCRIPTION>Only index into arrays using constant expressions (bounds.2).</DESCRIPTION>
+    <FUNCTION>StoreProfileInHistory</FUNCTION>
+    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
+    <FUNCLINE>184</FUNCLINE>
+    <PATH></PATH>
+  </DEFECT><DEFECT>
+    <SFA>
+      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
+      <FILENAME>profile.cpp</FILENAME>
+      <LINE>204</LINE>
+      <COLUMN>34</COLUMN>
+    </SFA>
+    <DEFECTCODE>26482</DEFECTCODE>
+    <DESCRIPTION>Only index into arrays using constant expressions (bounds.2).</DESCRIPTION>
+    <FUNCTION>StoreProfileInHistory</FUNCTION>
+    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
+    <FUNCLINE>184</FUNCLINE>
+    <PATH></PATH>
+  </DEFECT><DEFECT>
+    <SFA>
+      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
+      <FILENAME>profile.cpp</FILENAME>
+      <LINE>207</LINE>
+      <COLUMN>23</COLUMN>
+    </SFA>
+    <DEFECTCODE>26482</DEFECTCODE>
+    <DESCRIPTION>Only index into arrays using constant expressions (bounds.2).</DESCRIPTION>
+    <FUNCTION>StoreProfileInHistory</FUNCTION>
+    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
+    <FUNCLINE>184</FUNCLINE>
+    <PATH></PATH>
+  </DEFECT><DEFECT>
+    <SFA>
+      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
+      <FILENAME>profile.cpp</FILENAME>
+      <LINE>208</LINE>
+      <COLUMN>34</COLUMN>
+    </SFA>
+    <DEFECTCODE>26482</DEFECTCODE>
+    <DESCRIPTION>Only index into arrays using constant expressions (bounds.2).</DESCRIPTION>
+    <FUNCTION>StoreProfileInHistory</FUNCTION>
+    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
+    <FUNCLINE>184</FUNCLINE>
+    <PATH></PATH>
+  </DEFECT><DEFECT>
+    <SFA>
+      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
+      <FILENAME>profile.cpp</FILENAME>
+      <LINE>210</LINE>
+      <COLUMN>34</COLUMN>
+    </SFA>
+    <DEFECTCODE>26482</DEFECTCODE>
+    <DESCRIPTION>Only index into arrays using constant expressions (bounds.2).</DESCRIPTION>
+    <FUNCTION>StoreProfileInHistory</FUNCTION>
+    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
+    <FUNCLINE>184</FUNCLINE>
+    <PATH></PATH>
+  </DEFECT><DEFECT>
+    <SFA>
+      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
+      <FILENAME>profile.cpp</FILENAME>
+      <LINE>219</LINE>
+      <COLUMN>14</COLUMN>
+    </SFA>
+    <DEFECTCODE>26482</DEFECTCODE>
+    <DESCRIPTION>Only index into arrays using constant expressions (bounds.2).</DESCRIPTION>
+    <FUNCTION>StoreProfileInHistory</FUNCTION>
+    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
+    <FUNCLINE>184</FUNCLINE>
+    <PATH></PATH>
+  </DEFECT><DEFECT>
+    <SFA>
+      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
+      <FILENAME>profile.cpp</FILENAME>
+      <LINE>219</LINE>
+      <COLUMN>14</COLUMN>
+    </SFA>
+    <DEFECTCODE>26485</DEFECTCODE>
+    <DESCRIPTION>Expression '(g_history[i]).szName': No array to pointer decay (bounds.3).</DESCRIPTION>
+    <FUNCTION>StoreProfileInHistory</FUNCTION>
+    <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
+    <FUNCLINE>184</FUNCLINE>
+    <PATH></PATH>
+  </DEFECT><DEFECT>
+    <SFA>
+      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
+      <FILENAME>profile.cpp</FILENAME>
+      <LINE>220</LINE>
       <COLUMN>28</COLUMN>
     </SFA>
     <DEFECTCODE>26482</DEFECTCODE>
     <DESCRIPTION>Only index into arrays using constant expressions (bounds.2).</DESCRIPTION>
     <FUNCTION>StoreProfileInHistory</FUNCTION>
     <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
+    <FUNCLINE>184</FUNCLINE>
     <PATH></PATH>
   </DEFECT><DEFECT>
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>222</LINE>
+      <LINE>221</LINE>
       <COLUMN>26</COLUMN>
     </SFA>
     <DEFECTCODE>26482</DEFECTCODE>
     <DESCRIPTION>Only index into arrays using constant expressions (bounds.2).</DESCRIPTION>
     <FUNCTION>StoreProfileInHistory</FUNCTION>
     <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
+    <FUNCLINE>184</FUNCLINE>
     <PATH></PATH>
   </DEFECT><DEFECT>
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>187</LINE>
+      <LINE>186</LINE>
       <COLUMN>10</COLUMN>
     </SFA>
     <DEFECTCODE>26494</DEFECTCODE>
     <DESCRIPTION>Variable 'oldRatio' is uninitialized. Always initialize an object (type.5).</DESCRIPTION>
     <FUNCTION>StoreProfileInHistory</FUNCTION>
     <DECORATED>?StoreProfileInHistory@@YAXPEBDM@Z</DECORATED>
-    <FUNCLINE>185</FUNCLINE>
+    <FUNCLINE>184</FUNCLINE>
     <ADDITIONALINFO>
       <targetSymbol>oldRatio</targetSymbol>
     </ADDITIONALINFO>
@@ -1679,196 +1631,131 @@
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>230</LINE>
+      <LINE>228</LINE>
       <COLUMN>48</COLUMN>
     </SFA>
     <DEFECTCODE>26446</DEFECTCODE>
     <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
     <FUNCTION>GetProfileFromHistory</FUNCTION>
-    <DECORATED>?GetProfileFromHistory@@YAXPEBDPEAM11@Z</DECORATED>
-    <FUNCLINE>227</FUNCLINE>
+    <DECORATED>?GetProfileFromHistory@@YA?AUProfileStatistics@@PEBD@Z</DECORATED>
+    <FUNCLINE>226</FUNCLINE>
     <PATH></PATH>
   </DEFECT><DEFECT>
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>231</LINE>
+      <LINE>229</LINE>
       <COLUMN>29</COLUMN>
     </SFA>
     <DEFECTCODE>26446</DEFECTCODE>
     <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
     <FUNCTION>GetProfileFromHistory</FUNCTION>
-    <DECORATED>?GetProfileFromHistory@@YAXPEBDPEAM11@Z</DECORATED>
-    <FUNCLINE>227</FUNCLINE>
+    <DECORATED>?GetProfileFromHistory@@YA?AUProfileStatistics@@PEBD@Z</DECORATED>
+    <FUNCLINE>226</FUNCLINE>
+    <PATH></PATH>
+  </DEFECT><DEFECT>
+    <SFA>
+      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
+      <FILENAME>profile.cpp</FILENAME>
+      <LINE>231</LINE>
+      <COLUMN>27</COLUMN>
+    </SFA>
+    <DEFECTCODE>26446</DEFECTCODE>
+    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
+    <FUNCTION>GetProfileFromHistory</FUNCTION>
+    <DECORATED>?GetProfileFromHistory@@YA?AUProfileStatistics@@PEBD@Z</DECORATED>
+    <FUNCLINE>226</FUNCLINE>
     <PATH></PATH>
   </DEFECT><DEFECT>
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
       <LINE>232</LINE>
-      <COLUMN>30</COLUMN>
+      <COLUMN>27</COLUMN>
     </SFA>
     <DEFECTCODE>26446</DEFECTCODE>
     <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
     <FUNCTION>GetProfileFromHistory</FUNCTION>
-    <DECORATED>?GetProfileFromHistory@@YAXPEBDPEAM11@Z</DECORATED>
-    <FUNCLINE>227</FUNCLINE>
+    <DECORATED>?GetProfileFromHistory@@YA?AUProfileStatistics@@PEBD@Z</DECORATED>
+    <FUNCLINE>226</FUNCLINE>
     <PATH></PATH>
   </DEFECT><DEFECT>
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
       <LINE>233</LINE>
-      <COLUMN>30</COLUMN>
+      <COLUMN>27</COLUMN>
     </SFA>
     <DEFECTCODE>26446</DEFECTCODE>
     <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
     <FUNCTION>GetProfileFromHistory</FUNCTION>
-    <DECORATED>?GetProfileFromHistory@@YAXPEBDPEAM11@Z</DECORATED>
-    <FUNCLINE>227</FUNCLINE>
+    <DECORATED>?GetProfileFromHistory@@YA?AUProfileStatistics@@PEBD@Z</DECORATED>
+    <FUNCLINE>226</FUNCLINE>
     <PATH></PATH>
   </DEFECT><DEFECT>
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>234</LINE>
-      <COLUMN>30</COLUMN>
-    </SFA>
-    <DEFECTCODE>26446</DEFECTCODE>
-    <DESCRIPTION>Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4).</DESCRIPTION>
-    <FUNCTION>GetProfileFromHistory</FUNCTION>
-    <DECORATED>?GetProfileFromHistory@@YAXPEBDPEAM11@Z</DECORATED>
-    <FUNCLINE>227</FUNCLINE>
-    <PATH></PATH>
-  </DEFECT><DEFECT>
-    <SFA>
-      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
-      <FILENAME>profile.cpp</FILENAME>
-      <LINE>227</LINE>
-      <COLUMN>5</COLUMN>
+      <LINE>226</LINE>
+      <COLUMN>18</COLUMN>
     </SFA>
     <DEFECTCODE>26440</DEFECTCODE>
     <DESCRIPTION>Function 'GetProfileFromHistory' can be declared 'noexcept' (f.6).</DESCRIPTION>
     <FUNCTION>GetProfileFromHistory</FUNCTION>
-    <DECORATED>?GetProfileFromHistory@@YAXPEBDPEAM11@Z</DECORATED>
-    <FUNCLINE>227</FUNCLINE>
+    <DECORATED>?GetProfileFromHistory@@YA?AUProfileStatistics@@PEBD@Z</DECORATED>
+    <FUNCLINE>226</FUNCLINE>
     <PATH></PATH>
   </DEFECT><DEFECT>
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>227</LINE>
-      <COLUMN>5</COLUMN>
-    </SFA>
-    <DEFECTCODE>26429</DEFECTCODE>
-    <DESCRIPTION>Symbol 'max' is never tested for nullness, it can be marked as not_null (f.23).</DESCRIPTION>
-    <FUNCTION>GetProfileFromHistory</FUNCTION>
-    <DECORATED>?GetProfileFromHistory@@YAXPEBDPEAM11@Z</DECORATED>
-    <FUNCLINE>227</FUNCLINE>
-    <PATH></PATH>
-  </DEFECT><DEFECT>
-    <SFA>
-      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
-      <FILENAME>profile.cpp</FILENAME>
-      <LINE>227</LINE>
-      <COLUMN>5</COLUMN>
-    </SFA>
-    <DEFECTCODE>26429</DEFECTCODE>
-    <DESCRIPTION>Symbol 'min' is never tested for nullness, it can be marked as not_null (f.23).</DESCRIPTION>
-    <FUNCTION>GetProfileFromHistory</FUNCTION>
-    <DECORATED>?GetProfileFromHistory@@YAXPEBDPEAM11@Z</DECORATED>
-    <FUNCLINE>227</FUNCLINE>
-    <PATH></PATH>
-  </DEFECT><DEFECT>
-    <SFA>
-      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
-      <FILENAME>profile.cpp</FILENAME>
-      <LINE>227</LINE>
-      <COLUMN>5</COLUMN>
-    </SFA>
-    <DEFECTCODE>26429</DEFECTCODE>
-    <DESCRIPTION>Symbol 'ave' is never tested for nullness, it can be marked as not_null (f.23).</DESCRIPTION>
-    <FUNCTION>GetProfileFromHistory</FUNCTION>
-    <DECORATED>?GetProfileFromHistory@@YAXPEBDPEAM11@Z</DECORATED>
-    <FUNCLINE>227</FUNCLINE>
-    <PATH></PATH>
-  </DEFECT><DEFECT>
-    <SFA>
-      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
-      <FILENAME>profile.cpp</FILENAME>
-      <LINE>230</LINE>
+      <LINE>228</LINE>
       <COLUMN>57</COLUMN>
     </SFA>
     <DEFECTCODE>26482</DEFECTCODE>
     <DESCRIPTION>Only index into arrays using constant expressions (bounds.2).</DESCRIPTION>
     <FUNCTION>GetProfileFromHistory</FUNCTION>
-    <DECORATED>?GetProfileFromHistory@@YAXPEBDPEAM11@Z</DECORATED>
-    <FUNCLINE>227</FUNCLINE>
+    <DECORATED>?GetProfileFromHistory@@YA?AUProfileStatistics@@PEBD@Z</DECORATED>
+    <FUNCLINE>226</FUNCLINE>
     <PATH></PATH>
   </DEFECT><DEFECT>
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>231</LINE>
+      <LINE>229</LINE>
       <COLUMN>17</COLUMN>
     </SFA>
     <DEFECTCODE>26482</DEFECTCODE>
     <DESCRIPTION>Only index into arrays using constant expressions (bounds.2).</DESCRIPTION>
     <FUNCTION>GetProfileFromHistory</FUNCTION>
-    <DECORATED>?GetProfileFromHistory@@YAXPEBDPEAM11@Z</DECORATED>
-    <FUNCLINE>227</FUNCLINE>
+    <DECORATED>?GetProfileFromHistory@@YA?AUProfileStatistics@@PEBD@Z</DECORATED>
+    <FUNCLINE>226</FUNCLINE>
     <PATH></PATH>
   </DEFECT><DEFECT>
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>231</LINE>
+      <LINE>229</LINE>
       <COLUMN>17</COLUMN>
     </SFA>
     <DEFECTCODE>26485</DEFECTCODE>
     <DESCRIPTION>Expression '(g_history[i]).szName': No array to pointer decay (bounds.3).</DESCRIPTION>
     <FUNCTION>GetProfileFromHistory</FUNCTION>
-    <DECORATED>?GetProfileFromHistory@@YAXPEBDPEAM11@Z</DECORATED>
-    <FUNCLINE>227</FUNCLINE>
+    <DECORATED>?GetProfileFromHistory@@YA?AUProfileStatistics@@PEBD@Z</DECORATED>
+    <FUNCLINE>226</FUNCLINE>
     <PATH></PATH>
   </DEFECT><DEFECT>
     <SFA>
       <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
       <FILENAME>profile.cpp</FILENAME>
-      <LINE>232</LINE>
-      <COLUMN>17</COLUMN>
+      <LINE>231</LINE>
+      <COLUMN>28</COLUMN>
     </SFA>
     <DEFECTCODE>26482</DEFECTCODE>
     <DESCRIPTION>Only index into arrays using constant expressions (bounds.2).</DESCRIPTION>
     <FUNCTION>GetProfileFromHistory</FUNCTION>
-    <DECORATED>?GetProfileFromHistory@@YAXPEBDPEAM11@Z</DECORATED>
-    <FUNCLINE>227</FUNCLINE>
-    <PATH></PATH>
-  </DEFECT><DEFECT>
-    <SFA>
-      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
-      <FILENAME>profile.cpp</FILENAME>
-      <LINE>233</LINE>
-      <COLUMN>17</COLUMN>
-    </SFA>
-    <DEFECTCODE>26482</DEFECTCODE>
-    <DESCRIPTION>Only index into arrays using constant expressions (bounds.2).</DESCRIPTION>
-    <FUNCTION>GetProfileFromHistory</FUNCTION>
-    <DECORATED>?GetProfileFromHistory@@YAXPEBDPEAM11@Z</DECORATED>
-    <FUNCLINE>227</FUNCLINE>
-    <PATH></PATH>
-  </DEFECT><DEFECT>
-    <SFA>
-      <FILEPATH>D:\Assignment2\Rabin2026\</FILEPATH>
-      <FILENAME>profile.cpp</FILENAME>
-      <LINE>234</LINE>
-      <COLUMN>17</COLUMN>
-    </SFA>
-    <DEFECTCODE>26482</DEFECTCODE>
-    <DESCRIPTION>Only index into arrays using constant expressions (bounds.2).</DESCRIPTION>
-    <FUNCTION>GetProfileFromHistory</FUNCTION>
-    <DECORATED>?GetProfileFromHistory@@YAXPEBDPEAM11@Z</DECORATED>
-    <FUNCLINE>227</FUNCLINE>
+    <DECORATED>?GetProfileFromHistory@@YA?AUProfileStatistics@@PEBD@Z</DECORATED>
+    <FUNCLINE>226</FUNCLINE>
     <PATH></PATH>
   </DEFECT><DEFECT>
     <SFA>

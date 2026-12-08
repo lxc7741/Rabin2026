@@ -1185,10 +1185,41 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
+                  "startLine": 154,
+                  "startColumn": 31,
+                  "endLine": 154,
+                  "endColumn": 42
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/assignment2/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
+                },
+                "region": {
                   "startLine": 156,
-                  "startColumn": 31,
+                  "startColumn": 35,
                   "endLine": 156,
-                  "endColumn": 42
+                  "endColumn": 46
                 }
               },
               "logicalLocations": [
@@ -1216,40 +1247,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 157,
-                  "startColumn": 31,
-                  "endLine": 157,
-                  "endColumn": 42
-                }
-              },
-              "logicalLocations": [
-                {
-                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
-                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
-                  "kind": "function"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "ruleId": "C26446",
-          "message": {
-            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
-          },
-          "analysisTarget": {
-            "uri": "file:///d:/assignment2/rabin2026/profile.cpp"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
-                },
-                "region": {
-                  "startLine": 163,
+                  "startLine": 162,
                   "startColumn": 29,
-                  "endLine": 163,
+                  "endLine": 162,
                   "endColumn": 40
                 }
               },
@@ -1278,9 +1278,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 165,
+                  "startLine": 164,
                   "startColumn": 30,
-                  "endLine": 165,
+                  "endLine": 164,
                   "endColumn": 41
                 }
               },
@@ -1309,9 +1309,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 166,
+                  "startLine": 165,
                   "startColumn": 34,
-                  "endLine": 166,
+                  "endLine": 165,
                   "endColumn": 45
                 }
               },
@@ -1340,9 +1340,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 180,
+                  "startLine": 179,
                   "startColumn": 13,
-                  "endLine": 180,
+                  "endLine": 179,
                   "endColumn": 24
                 }
               },
@@ -1526,9 +1526,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 156,
+                  "startLine": 154,
                   "startColumn": 9,
-                  "endLine": 156,
+                  "endLine": 154,
                   "endColumn": 52
                 }
               },
@@ -1557,9 +1557,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 156,
+                  "startLine": 154,
                   "startColumn": 9,
-                  "endLine": 156,
+                  "endLine": 154,
                   "endColumn": 52
                 }
               },
@@ -1588,10 +1588,10 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 157,
-                  "startColumn": 9,
-                  "endLine": 157,
-                  "endColumn": 73
+                  "startLine": 156,
+                  "startColumn": 13,
+                  "endLine": 156,
+                  "endColumn": 47
                 }
               },
               "logicalLocations": [
@@ -1619,10 +1619,10 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 157,
-                  "startColumn": 9,
-                  "endLine": 157,
-                  "endColumn": 73
+                  "startLine": 156,
+                  "startColumn": 13,
+                  "endLine": 156,
+                  "endColumn": 47
                 }
               },
               "logicalLocations": [
@@ -1639,6 +1639,37 @@
           "ruleId": "C26485",
           "message": {
             "text": "Expression 'ave': No array to pointer decay (bounds.3)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/assignment2/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 159,
+                  "startColumn": 9,
+                  "endLine": 159,
+                  "endColumn": 31
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26485",
+          "message": {
+            "text": "Expression 'min': No array to pointer decay (bounds.3)."
           },
           "analysisTarget": {
             "uri": "file:///d:/assignment2/rabin2026/profile.cpp"
@@ -1669,7 +1700,7 @@
         {
           "ruleId": "C26485",
           "message": {
-            "text": "Expression 'min': No array to pointer decay (bounds.3)."
+            "text": "Expression 'max': No array to pointer decay (bounds.3)."
           },
           "analysisTarget": {
             "uri": "file:///d:/assignment2/rabin2026/profile.cpp"
@@ -1700,7 +1731,7 @@
         {
           "ruleId": "C26485",
           "message": {
-            "text": "Expression 'max': No array to pointer decay (bounds.3)."
+            "text": "Expression 'num': No array to pointer decay (bounds.3)."
           },
           "analysisTarget": {
             "uri": "file:///d:/assignment2/rabin2026/profile.cpp"
@@ -1715,37 +1746,6 @@
                   "startLine": 162,
                   "startColumn": 9,
                   "endLine": 162,
-                  "endColumn": 31
-                }
-              },
-              "logicalLocations": [
-                {
-                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
-                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
-                  "kind": "function"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "ruleId": "C26485",
-          "message": {
-            "text": "Expression 'num': No array to pointer decay (bounds.3)."
-          },
-          "analysisTarget": {
-            "uri": "file:///d:/assignment2/rabin2026/profile.cpp"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
-                },
-                "region": {
-                  "startLine": 163,
-                  "startColumn": 9,
-                  "endLine": 163,
                   "endColumn": 41
                 }
               },
@@ -1774,9 +1774,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 163,
+                  "startLine": 162,
                   "startColumn": 9,
-                  "endLine": 163,
+                  "endLine": 162,
                   "endColumn": 41
                 }
               },
@@ -1805,9 +1805,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 165,
+                  "startLine": 164,
                   "startColumn": 9,
-                  "endLine": 165,
+                  "endLine": 164,
                   "endColumn": 42
                 }
               },
@@ -1836,9 +1836,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 165,
+                  "startLine": 164,
                   "startColumn": 9,
-                  "endLine": 165,
+                  "endLine": 164,
                   "endColumn": 42
                 }
               },
@@ -1867,9 +1867,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 165,
+                  "startLine": 164,
                   "startColumn": 9,
-                  "endLine": 165,
+                  "endLine": 164,
                   "endColumn": 42
                 }
               },
@@ -1898,9 +1898,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 166,
+                  "startLine": 165,
                   "startColumn": 25,
-                  "endLine": 166,
+                  "endLine": 165,
                   "endColumn": 46
                 }
               },
@@ -1929,9 +1929,40 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 167,
+                  "startLine": 166,
                   "startColumn": 13,
-                  "endLine": 167,
+                  "endLine": 166,
+                  "endColumn": 36
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26485",
+          "message": {
+            "text": "Expression 'indentedName': No array to pointer decay (bounds.3)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/assignment2/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 166,
+                  "startColumn": 13,
+                  "endLine": 166,
                   "endColumn": 36
                 }
               },
@@ -1963,37 +1994,6 @@
                   "startLine": 167,
                   "startColumn": 13,
                   "endLine": 167,
-                  "endColumn": 36
-                }
-              },
-              "logicalLocations": [
-                {
-                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
-                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
-                  "kind": "function"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "ruleId": "C26485",
-          "message": {
-            "text": "Expression 'indentedName': No array to pointer decay (bounds.3)."
-          },
-          "analysisTarget": {
-            "uri": "file:///d:/assignment2/rabin2026/profile.cpp"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
-                },
-                "region": {
-                  "startLine": 168,
-                  "startColumn": 13,
-                  "endLine": 168,
                   "endColumn": 34
                 }
               },
@@ -2022,9 +2022,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 168,
+                  "startLine": 167,
                   "startColumn": 13,
-                  "endLine": 168,
+                  "endLine": 167,
                   "endColumn": 34
                 }
               },
@@ -2053,7 +2053,7 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 171,
+                  "startLine": 170,
                   "startColumn": 16
                 }
               },
@@ -2082,7 +2082,7 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 171,
+                  "startLine": 170,
                   "startColumn": 16
                 }
               },
@@ -2111,7 +2111,7 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 171,
+                  "startLine": 170,
                   "startColumn": 16
                 }
               },
@@ -2140,7 +2140,7 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 171,
+                  "startLine": 170,
                   "startColumn": 16
                 }
               },
@@ -2169,7 +2169,7 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 171,
+                  "startLine": 170,
                   "startColumn": 16
                 }
               },
@@ -2198,7 +2198,7 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 171,
+                  "startLine": 170,
                   "startColumn": 16
                 }
               },
@@ -2227,9 +2227,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 173,
+                  "startLine": 172,
                   "startColumn": 9,
-                  "endLine": 173,
+                  "endLine": 172,
                   "endColumn": 24
                 }
               },
@@ -2258,9 +2258,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 180,
+                  "startLine": 179,
                   "startColumn": 13,
-                  "endLine": 180,
+                  "endLine": 179,
                   "endColumn": 35
                 }
               },
@@ -2309,38 +2309,6 @@
         {
           "ruleId": "C26494",
           "message": {
-            "text": "Variable 'min' is uninitialized. Always initialize an object (type.5)."
-          },
-          "analysisTarget": {
-            "uri": "file:///d:/assignment2/rabin2026/profile.cpp"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
-                },
-                "region": {
-                  "startLine": 142,
-                  "startColumn": 23
-                }
-              },
-              "logicalLocations": [
-                {
-                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
-                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
-                  "kind": "function"
-                }
-              ]
-            }
-          ],
-          "properties": {
-            "targetSymbol": "min"
-          }
-        },
-        {
-          "ruleId": "C26494",
-          "message": {
             "text": "Variable 'max' is uninitialized. Always initialize an object (type.5)."
           },
           "analysisTarget": {
@@ -2368,6 +2336,38 @@
           ],
           "properties": {
             "targetSymbol": "max"
+          }
+        },
+        {
+          "ruleId": "C26494",
+          "message": {
+            "text": "Variable 'min' is uninitialized. Always initialize an object (type.5)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/assignment2/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 142,
+                  "startColumn": 23
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
+                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "targetSymbol": "min"
           }
         },
         {
@@ -2501,102 +2501,6 @@
         {
           "ruleId": "C26494",
           "message": {
-            "text": "Variable 'maxTime' is uninitialized. Always initialize an object (type.5)."
-          },
-          "analysisTarget": {
-            "uri": "file:///d:/assignment2/rabin2026/profile.cpp"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
-                },
-                "region": {
-                  "startLine": 140,
-                  "startColumn": 58
-                }
-              },
-              "logicalLocations": [
-                {
-                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
-                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
-                  "kind": "function"
-                }
-              ]
-            }
-          ],
-          "properties": {
-            "targetSymbol": "maxTime"
-          }
-        },
-        {
-          "ruleId": "C26494",
-          "message": {
-            "text": "Variable 'minTime' is uninitialized. Always initialize an object (type.5)."
-          },
-          "analysisTarget": {
-            "uri": "file:///d:/assignment2/rabin2026/profile.cpp"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
-                },
-                "region": {
-                  "startLine": 140,
-                  "startColumn": 49
-                }
-              },
-              "logicalLocations": [
-                {
-                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
-                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
-                  "kind": "function"
-                }
-              ]
-            }
-          ],
-          "properties": {
-            "targetSymbol": "minTime"
-          }
-        },
-        {
-          "ruleId": "C26494",
-          "message": {
-            "text": "Variable 'aveTime' is uninitialized. Always initialize an object (type.5)."
-          },
-          "analysisTarget": {
-            "uri": "file:///d:/assignment2/rabin2026/profile.cpp"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
-                },
-                "region": {
-                  "startLine": 140,
-                  "startColumn": 40
-                }
-              },
-              "logicalLocations": [
-                {
-                  "fullyQualifiedName": "ProfileDumpOutputToBuffer",
-                  "decoratedName": "?ProfileDumpOutputToBuffer@@YAXXZ",
-                  "kind": "function"
-                }
-              ]
-            }
-          ],
-          "properties": {
-            "targetSymbol": "aveTime"
-          }
-        },
-        {
-          "ruleId": "C26494",
-          "message": {
             "text": "Variable 'percentTime' is uninitialized. Always initialize an object (type.5)."
           },
           "analysisTarget": {
@@ -2673,9 +2577,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 194,
+                  "startLine": 193,
                   "startColumn": 38,
-                  "endLine": 194,
+                  "endLine": 193,
                   "endColumn": 49
                 }
               },
@@ -2704,9 +2608,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 195,
+                  "startLine": 194,
                   "startColumn": 19,
-                  "endLine": 195,
+                  "endLine": 194,
                   "endColumn": 30
                 }
               },
@@ -2735,9 +2639,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 196,
+                  "startLine": 195,
                   "startColumn": 13,
-                  "endLine": 196,
+                  "endLine": 195,
                   "endColumn": 24
                 }
               },
@@ -2766,9 +2670,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 196,
+                  "startLine": 195,
                   "startColumn": 34,
-                  "endLine": 196,
+                  "endLine": 195,
                   "endColumn": 45
                 }
               },
@@ -2797,9 +2701,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 197,
+                  "startLine": 196,
                   "startColumn": 26,
-                  "endLine": 197,
+                  "endLine": 196,
                   "endColumn": 37
                 }
               },
@@ -2828,9 +2732,40 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 198,
+                  "startLine": 197,
                   "startColumn": 17,
-                  "endLine": 198,
+                  "endLine": 197,
+                  "endColumn": 28
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/assignment2/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 199,
+                  "startColumn": 17,
+                  "endLine": 199,
                   "endColumn": 28
                 }
               },
@@ -2860,39 +2795,8 @@
                 },
                 "region": {
                   "startLine": 200,
-                  "startColumn": 17,
-                  "endLine": 200,
-                  "endColumn": 28
-                }
-              },
-              "logicalLocations": [
-                {
-                  "fullyQualifiedName": "StoreProfileInHistory",
-                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
-                  "kind": "function"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "ruleId": "C26446",
-          "message": {
-            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
-          },
-          "analysisTarget": {
-            "uri": "file:///d:/assignment2/rabin2026/profile.cpp"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
-                },
-                "region": {
-                  "startLine": 201,
                   "startColumn": 22,
-                  "endLine": 201,
+                  "endLine": 200,
                   "endColumn": 33
                 }
               },
@@ -2921,9 +2825,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 204,
+                  "startLine": 203,
                   "startColumn": 16,
-                  "endLine": 204,
+                  "endLine": 203,
                   "endColumn": 27
                 }
               },
@@ -2952,9 +2856,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 205,
+                  "startLine": 204,
                   "startColumn": 17,
-                  "endLine": 205,
+                  "endLine": 204,
                   "endColumn": 28
                 }
               },
@@ -2983,9 +2887,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 208,
+                  "startLine": 207,
                   "startColumn": 26,
-                  "endLine": 208,
+                  "endLine": 207,
                   "endColumn": 37
                 }
               },
@@ -3014,9 +2918,40 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 209,
+                  "startLine": 208,
                   "startColumn": 17,
-                  "endLine": 209,
+                  "endLine": 208,
+                  "endColumn": 28
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/assignment2/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 210,
+                  "startColumn": 17,
+                  "endLine": 210,
                   "endColumn": 28
                 }
               },
@@ -3046,39 +2981,8 @@
                 },
                 "region": {
                   "startLine": 211,
-                  "startColumn": 17,
-                  "endLine": 211,
-                  "endColumn": 28
-                }
-              },
-              "logicalLocations": [
-                {
-                  "fullyQualifiedName": "StoreProfileInHistory",
-                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
-                  "kind": "function"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "ruleId": "C26446",
-          "message": {
-            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
-          },
-          "analysisTarget": {
-            "uri": "file:///d:/assignment2/rabin2026/profile.cpp"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
-                },
-                "region": {
-                  "startLine": 212,
                   "startColumn": 22,
-                  "endLine": 212,
+                  "endLine": 211,
                   "endColumn": 33
                 }
               },
@@ -3107,10 +3011,41 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 220,
+                  "startLine": 219,
                   "startColumn": 16,
-                  "endLine": 220,
+                  "endLine": 219,
                   "endColumn": 27
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/assignment2/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 220,
+                  "startColumn": 9,
+                  "endLine": 220,
+                  "endColumn": 20
                 }
               },
               "logicalLocations": [
@@ -3169,40 +3104,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 222,
-                  "startColumn": 9,
-                  "endLine": 222,
-                  "endColumn": 20
-                }
-              },
-              "logicalLocations": [
-                {
-                  "fullyQualifiedName": "StoreProfileInHistory",
-                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
-                  "kind": "function"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "ruleId": "C26446",
-          "message": {
-            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
-          },
-          "analysisTarget": {
-            "uri": "file:///d:/assignment2/rabin2026/profile.cpp"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
-                },
-                "region": {
-                  "startLine": 222,
+                  "startLine": 221,
                   "startColumn": 29,
-                  "endLine": 222,
+                  "endLine": 221,
                   "endColumn": 40
                 }
               },
@@ -3231,9 +3135,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 222,
+                  "startLine": 221,
                   "startColumn": 49,
-                  "endLine": 222,
+                  "endLine": 221,
                   "endColumn": 60
                 }
               },
@@ -3262,9 +3166,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 194,
+                  "startLine": 193,
                   "startColumn": 38,
-                  "endLine": 194,
+                  "endLine": 193,
                   "endColumn": 61
                 }
               },
@@ -3293,9 +3197,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 195,
+                  "startLine": 194,
                   "startColumn": 12,
-                  "endLine": 195,
+                  "endLine": 194,
                   "endColumn": 40
                 }
               },
@@ -3324,9 +3228,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 195,
+                  "startLine": 194,
                   "startColumn": 12,
-                  "endLine": 195,
+                  "endLine": 194,
                   "endColumn": 40
                 }
               },
@@ -3355,9 +3259,40 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 196,
+                  "startLine": 195,
                   "startColumn": 13,
-                  "endLine": 196,
+                  "endLine": 195,
+                  "endColumn": 77
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/assignment2/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 195,
+                  "startColumn": 13,
+                  "endLine": 195,
                   "endColumn": 77
                 }
               },
@@ -3387,9 +3322,9 @@
                 },
                 "region": {
                   "startLine": 196,
-                  "startColumn": 13,
+                  "startColumn": 16,
                   "endLine": 196,
-                  "endColumn": 77
+                  "endColumn": 38
                 }
               },
               "logicalLocations": [
@@ -3418,39 +3353,8 @@
                 },
                 "region": {
                   "startLine": 197,
-                  "startColumn": 16,
-                  "endLine": 197,
-                  "endColumn": 38
-                }
-              },
-              "logicalLocations": [
-                {
-                  "fullyQualifiedName": "StoreProfileInHistory",
-                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
-                  "kind": "function"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "ruleId": "C26482",
-          "message": {
-            "text": "Only index into arrays using constant expressions (bounds.2)."
-          },
-          "analysisTarget": {
-            "uri": "file:///d:/assignment2/rabin2026/profile.cpp"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
-                },
-                "region": {
-                  "startLine": 198,
                   "startColumn": 17,
-                  "endLine": 198,
+                  "endLine": 197,
                   "endColumn": 37
                 }
               },
@@ -3479,7 +3383,7 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 200,
+                  "startLine": 199,
                   "startColumn": 35
                 }
               },
@@ -3508,7 +3412,7 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 200,
+                  "startLine": 199,
                   "startColumn": 35
                 }
               },
@@ -3537,9 +3441,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 204,
+                  "startLine": 203,
                   "startColumn": 16,
-                  "endLine": 204,
+                  "endLine": 203,
                   "endColumn": 36
                 }
               },
@@ -3568,9 +3472,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 205,
+                  "startLine": 204,
                   "startColumn": 17,
-                  "endLine": 205,
+                  "endLine": 204,
                   "endColumn": 37
                 }
               },
@@ -3599,9 +3503,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 208,
+                  "startLine": 207,
                   "startColumn": 16,
-                  "endLine": 208,
+                  "endLine": 207,
                   "endColumn": 38
                 }
               },
@@ -3630,9 +3534,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 209,
+                  "startLine": 208,
                   "startColumn": 17,
-                  "endLine": 209,
+                  "endLine": 208,
                   "endColumn": 37
                 }
               },
@@ -3661,7 +3565,7 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 211,
+                  "startLine": 210,
                   "startColumn": 35
                 }
               },
@@ -3690,7 +3594,7 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 211,
+                  "startLine": 210,
                   "startColumn": 35
                 }
               },
@@ -3719,9 +3623,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 220,
+                  "startLine": 219,
                   "startColumn": 9,
-                  "endLine": 220,
+                  "endLine": 219,
                   "endColumn": 37
                 }
               },
@@ -3750,10 +3654,41 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
+                  "startLine": 219,
+                  "startColumn": 9,
+                  "endLine": 219,
+                  "endColumn": 37
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "StoreProfileInHistory",
+                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26482",
+          "message": {
+            "text": "Only index into arrays using constant expressions (bounds.2)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/assignment2/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
+                },
+                "region": {
                   "startLine": 220,
                   "startColumn": 9,
                   "endLine": 220,
-                  "endColumn": 37
+                  "endColumn": 31
                 }
               },
               "logicalLocations": [
@@ -3784,37 +3719,6 @@
                   "startLine": 221,
                   "startColumn": 9,
                   "endLine": 221,
-                  "endColumn": 31
-                }
-              },
-              "logicalLocations": [
-                {
-                  "fullyQualifiedName": "StoreProfileInHistory",
-                  "decoratedName": "?StoreProfileInHistory@@YAXPEBDM@Z",
-                  "kind": "function"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "ruleId": "C26482",
-          "message": {
-            "text": "Only index into arrays using constant expressions (bounds.2)."
-          },
-          "analysisTarget": {
-            "uri": "file:///d:/assignment2/rabin2026/profile.cpp"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
-                },
-                "region": {
-                  "startLine": 222,
-                  "startColumn": 9,
-                  "endLine": 222,
                   "endColumn": 69
                 }
               },
@@ -3843,9 +3747,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 222,
+                  "startLine": 221,
                   "startColumn": 9,
-                  "endLine": 222,
+                  "endLine": 221,
                   "endColumn": 69
                 }
               },
@@ -3874,9 +3778,9 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 222,
+                  "startLine": 221,
                   "startColumn": 9,
-                  "endLine": 222,
+                  "endLine": 221,
                   "endColumn": 69
                 }
               },
@@ -3905,7 +3809,7 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 187,
+                  "startLine": 186,
                   "startColumn": 11
                 }
               },
@@ -3937,16 +3841,47 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 230,
+                  "startLine": 228,
                   "startColumn": 38,
-                  "endLine": 230,
+                  "endLine": 228,
                   "endColumn": 49
                 }
               },
               "logicalLocations": [
                 {
                   "fullyQualifiedName": "GetProfileFromHistory",
-                  "decoratedName": "?GetProfileFromHistory@@YAXPEBDPEAM11@Z",
+                  "decoratedName": "?GetProfileFromHistory@@YA?AUProfileStatistics@@PEBD@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "C26446",
+          "message": {
+            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
+          },
+          "analysisTarget": {
+            "uri": "file:///d:/assignment2/rabin2026/profile.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
+                },
+                "region": {
+                  "startLine": 229,
+                  "startColumn": 19,
+                  "endLine": 229,
+                  "endColumn": 30
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "GetProfileFromHistory",
+                  "decoratedName": "?GetProfileFromHistory@@YA?AUProfileStatistics@@PEBD@Z",
                   "kind": "function"
                 }
               ]
@@ -3969,15 +3904,15 @@
                 },
                 "region": {
                   "startLine": 231,
-                  "startColumn": 19,
+                  "startColumn": 17,
                   "endLine": 231,
-                  "endColumn": 30
+                  "endColumn": 28
                 }
               },
               "logicalLocations": [
                 {
                   "fullyQualifiedName": "GetProfileFromHistory",
-                  "decoratedName": "?GetProfileFromHistory@@YAXPEBDPEAM11@Z",
+                  "decoratedName": "?GetProfileFromHistory@@YA?AUProfileStatistics@@PEBD@Z",
                   "kind": "function"
                 }
               ]
@@ -4000,15 +3935,15 @@
                 },
                 "region": {
                   "startLine": 232,
-                  "startColumn": 20,
+                  "startColumn": 17,
                   "endLine": 232,
-                  "endColumn": 31
+                  "endColumn": 28
                 }
               },
               "logicalLocations": [
                 {
                   "fullyQualifiedName": "GetProfileFromHistory",
-                  "decoratedName": "?GetProfileFromHistory@@YAXPEBDPEAM11@Z",
+                  "decoratedName": "?GetProfileFromHistory@@YA?AUProfileStatistics@@PEBD@Z",
                   "kind": "function"
                 }
               ]
@@ -4031,46 +3966,15 @@
                 },
                 "region": {
                   "startLine": 233,
-                  "startColumn": 20,
+                  "startColumn": 17,
                   "endLine": 233,
-                  "endColumn": 31
+                  "endColumn": 28
                 }
               },
               "logicalLocations": [
                 {
                   "fullyQualifiedName": "GetProfileFromHistory",
-                  "decoratedName": "?GetProfileFromHistory@@YAXPEBDPEAM11@Z",
-                  "kind": "function"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "ruleId": "C26446",
-          "message": {
-            "text": "Prefer to use gsl::at() instead of unchecked subscript operator (bounds.4)."
-          },
-          "analysisTarget": {
-            "uri": "file:///d:/assignment2/rabin2026/profile.cpp"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
-                },
-                "region": {
-                  "startLine": 234,
-                  "startColumn": 20,
-                  "endLine": 234,
-                  "endColumn": 31
-                }
-              },
-              "logicalLocations": [
-                {
-                  "fullyQualifiedName": "GetProfileFromHistory",
-                  "decoratedName": "?GetProfileFromHistory@@YAXPEBDPEAM11@Z",
+                  "decoratedName": "?GetProfileFromHistory@@YA?AUProfileStatistics@@PEBD@Z",
                   "kind": "function"
                 }
               ]
@@ -4092,101 +3996,14 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 227,
-                  "startColumn": 6
+                  "startLine": 226,
+                  "startColumn": 19
                 }
               },
               "logicalLocations": [
                 {
                   "fullyQualifiedName": "GetProfileFromHistory",
-                  "decoratedName": "?GetProfileFromHistory@@YAXPEBDPEAM11@Z",
-                  "kind": "function"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "ruleId": "C26429",
-          "message": {
-            "text": "Symbol 'max' is never tested for nullness, it can be marked as not_null (f.23)."
-          },
-          "analysisTarget": {
-            "uri": "file:///d:/assignment2/rabin2026/profile.cpp"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
-                },
-                "region": {
-                  "startLine": 227,
-                  "startColumn": 6
-                }
-              },
-              "logicalLocations": [
-                {
-                  "fullyQualifiedName": "GetProfileFromHistory",
-                  "decoratedName": "?GetProfileFromHistory@@YAXPEBDPEAM11@Z",
-                  "kind": "function"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "ruleId": "C26429",
-          "message": {
-            "text": "Symbol 'min' is never tested for nullness, it can be marked as not_null (f.23)."
-          },
-          "analysisTarget": {
-            "uri": "file:///d:/assignment2/rabin2026/profile.cpp"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
-                },
-                "region": {
-                  "startLine": 227,
-                  "startColumn": 6
-                }
-              },
-              "logicalLocations": [
-                {
-                  "fullyQualifiedName": "GetProfileFromHistory",
-                  "decoratedName": "?GetProfileFromHistory@@YAXPEBDPEAM11@Z",
-                  "kind": "function"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "ruleId": "C26429",
-          "message": {
-            "text": "Symbol 'ave' is never tested for nullness, it can be marked as not_null (f.23)."
-          },
-          "analysisTarget": {
-            "uri": "file:///d:/assignment2/rabin2026/profile.cpp"
-          },
-          "locations": [
-            {
-              "physicalLocation": {
-                "artifactLocation": {
-                  "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
-                },
-                "region": {
-                  "startLine": 227,
-                  "startColumn": 6
-                }
-              },
-              "logicalLocations": [
-                {
-                  "fullyQualifiedName": "GetProfileFromHistory",
-                  "decoratedName": "?GetProfileFromHistory@@YAXPEBDPEAM11@Z",
+                  "decoratedName": "?GetProfileFromHistory@@YA?AUProfileStatistics@@PEBD@Z",
                   "kind": "function"
                 }
               ]
@@ -4208,16 +4025,16 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 230,
+                  "startLine": 228,
                   "startColumn": 38,
-                  "endLine": 230,
+                  "endLine": 228,
                   "endColumn": 61
                 }
               },
               "logicalLocations": [
                 {
                   "fullyQualifiedName": "GetProfileFromHistory",
-                  "decoratedName": "?GetProfileFromHistory@@YAXPEBDPEAM11@Z",
+                  "decoratedName": "?GetProfileFromHistory@@YA?AUProfileStatistics@@PEBD@Z",
                   "kind": "function"
                 }
               ]
@@ -4239,16 +4056,16 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 231,
+                  "startLine": 229,
                   "startColumn": 12,
-                  "endLine": 231,
+                  "endLine": 229,
                   "endColumn": 40
                 }
               },
               "logicalLocations": [
                 {
                   "fullyQualifiedName": "GetProfileFromHistory",
-                  "decoratedName": "?GetProfileFromHistory@@YAXPEBDPEAM11@Z",
+                  "decoratedName": "?GetProfileFromHistory@@YA?AUProfileStatistics@@PEBD@Z",
                   "kind": "function"
                 }
               ]
@@ -4270,16 +4087,16 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 231,
+                  "startLine": 229,
                   "startColumn": 12,
-                  "endLine": 231,
+                  "endLine": 229,
                   "endColumn": 40
                 }
               },
               "logicalLocations": [
                 {
                   "fullyQualifiedName": "GetProfileFromHistory",
-                  "decoratedName": "?GetProfileFromHistory@@YAXPEBDPEAM11@Z",
+                  "decoratedName": "?GetProfileFromHistory@@YA?AUProfileStatistics@@PEBD@Z",
                   "kind": "function"
                 }
               ]
@@ -4301,16 +4118,14 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 232,
-                  "startColumn": 14,
-                  "endLine": 232,
-                  "endColumn": 32
+                  "startLine": 231,
+                  "startColumn": 29
                 }
               },
               "logicalLocations": [
                 {
                   "fullyQualifiedName": "GetProfileFromHistory",
-                  "decoratedName": "?GetProfileFromHistory@@YAXPEBDPEAM11@Z",
+                  "decoratedName": "?GetProfileFromHistory@@YA?AUProfileStatistics@@PEBD@Z",
                   "kind": "function"
                 }
               ]
@@ -4332,16 +4147,14 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 233,
-                  "startColumn": 14,
-                  "endLine": 233,
-                  "endColumn": 32
+                  "startLine": 231,
+                  "startColumn": 29
                 }
               },
               "logicalLocations": [
                 {
                   "fullyQualifiedName": "GetProfileFromHistory",
-                  "decoratedName": "?GetProfileFromHistory@@YAXPEBDPEAM11@Z",
+                  "decoratedName": "?GetProfileFromHistory@@YA?AUProfileStatistics@@PEBD@Z",
                   "kind": "function"
                 }
               ]
@@ -4363,16 +4176,14 @@
                   "uri": "file:///D:/Assignment2/Rabin2026/profile.cpp"
                 },
                 "region": {
-                  "startLine": 234,
-                  "startColumn": 14,
-                  "endLine": 234,
-                  "endColumn": 32
+                  "startLine": 231,
+                  "startColumn": 29
                 }
               },
               "logicalLocations": [
                 {
                   "fullyQualifiedName": "GetProfileFromHistory",
-                  "decoratedName": "?GetProfileFromHistory@@YAXPEBDPEAM11@Z",
+                  "decoratedName": "?GetProfileFromHistory@@YA?AUProfileStatistics@@PEBD@Z",
                   "kind": "function"
                 }
               ]
@@ -4403,7 +4214,7 @@
             "resultFile"
           ],
           "hashes": {
-            "sha-256": "0cffaf530ee62585f285afdbfaacf6528a4aae614e1e6aabb1b383836bae4ffb"
+            "sha-256": "42f416704ff1817eb91aa5687db3de92e705a065fdc4e035177ea498dae7de9e"
           }
         },
         {
@@ -4411,7 +4222,7 @@
             "uri": "file:///d:/assignment2/rabin2026/profile.h"
           },
           "hashes": {
-            "sha-256": "80b7ca5b163122108c20fc6df7038132995907e63f2895634a9a57c636ddcf8a"
+            "sha-256": "b1384b32f5356cd2ae46bf33b9c0f3b58c6b0d150df584e5aefa3c928c8f8d07"
           }
         },
         {

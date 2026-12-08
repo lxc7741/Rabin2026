@@ -10,13 +10,20 @@
 
 #ifndef _PROFILE_H
 #define _PROFILE_H
+struct ProfileStatistics
+{
+    float average;
+    float minimum;
+    float maximum;
+};
+
 
 void ProfileInit(void);
 void ProfileBegin(const char* name);
 void ProfileEnd(const char* name);
 void ProfileDumpOutputToBuffer(void);
 void StoreProfileInHistory(const char* name, float percent);
-void GetProfileFromHistory(const char* name, float* ave, float* min, float* max);
+ProfileStatistics GetProfileFromHistory(const char* name);
 void ProfileDraw(void);
 
 #endif

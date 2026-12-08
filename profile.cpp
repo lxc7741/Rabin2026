@@ -137,7 +137,7 @@ void ProfileDumpOutputToBuffer(void){
 
     while(i < NUM_PROFILE_SAMPLES && g_samples[i].bValid == true){
         unsigned int indent = 0;
-        float sampleTime, percentTime, aveTime, minTime, maxTime;
+        float sampleTime, percentTime;
         char line[256], name[256], indentedName[256];
         char ave[16], min[16], max[16], num[16];
 
@@ -150,11 +150,10 @@ void ProfileDumpOutputToBuffer(void){
         sampleTime = g_samples[i].fAccumulator - g_samples[i].fChildrenSampleTime;
         percentTime = (sampleTime / (g_endProfile - g_startProfile)) * 100.0f;
 
-        aveTime = minTime = maxTime = percentTime;
-
         // Add new measurement into the history and get the ave, min, and max
         StoreProfileInHistory(g_samples[i].szName, percentTime);
-        GetProfileFromHistory(g_samples[i].szName, &aveTime, &minTime, &maxTime);
+        const auto [aveTime, minTime, maxTime] =
+            GetProfileFromHistory(g_samples[i].szName);
 
         // Format the data
         sprintf(ave, "%3.1f", aveTime);
@@ -224,19 +223,19 @@ void StoreProfileInHistory(const char* name, float percent){
         assert(!"Exceeded Max Available Profile Samples!");
     }
 }
-void GetProfileFromHistory(const char* name, float* ave, float* min,
-    float* max){
+ProfileStatistics GetProfileFromHistory(const char* name){
     unsigned int i = 0;
     while(i < NUM_PROFILE_SAMPLES && g_history[i].bValid == true){
-        if(strcmp(g_history[i].szName, name) == 0){ // Found the sample
-            *ave = g_history[i].fAve;
-            *min = g_history[i].fMin;
-            *max = g_history[i].fMax;
-            return;
+        if(strcmp(g_history[i].szName, name) == 0){
+            return {
+                g_history[i].fAve,
+                g_history[i].fMin,
+                g_history[i].fMax
+            };
         }
         i++;
     }
-    *ave = *min = *max = 0.0f;
+    return { 0.0f, 0.0f, 0.0f };
 }
 void ProfileDraw(void){
     if(!textBox.empty()){
