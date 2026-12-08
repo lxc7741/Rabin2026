@@ -8,6 +8,9 @@
 #include <assert.h>
 #include <stdio.h>
 #include <string.h>
+
+#include <algorithm>
+#include <iterator>
 typedef struct{
     bool bValid;                    // Whether this data is valid
     unsigned int iProfileInstances; // # of times ProfileBegin called
@@ -43,33 +46,43 @@ void ProfileInit(void){
     g_startProfile = GetExactTime();
 }
 void ProfileBegin(const char* name){
-    unsigned int i = 0;
-
-    while(i < NUM_PROFILE_SAMPLES && g_samples[i].bValid == true){
-        if(strcmp(g_samples[i].szName, name) == 0){
-          // Found the sample
-            g_samples[i].iOpenProfiles++;
-            g_samples[i].iProfileInstances++;
-            g_samples[i].fStartTime = GetExactTime();
-            assert(g_samples[i].iOpenProfiles == 1); // max 1 open at once
-            return;
+    auto it = std::ranges::find_if(
+        g_samples,
+        [name](const ProfileSample& sample)
+        {
+            return !sample.bValid ||
+                strcmp(sample.szName, name) == 0;
         }
-        i++;
-    }
+    );
 
-    if(i >= NUM_PROFILE_SAMPLES){
+    if (it == std::end(g_samples))
+    {
         assert(!"Exceeded Max Available Profile Samples");
         return;
     }
 
-    strcpy(g_samples[i].szName, name);
-    g_samples[i].bValid = true;
-    g_samples[i].iOpenProfiles = 1;
-    g_samples[i].iProfileInstances = 1;
-    g_samples[i].fAccumulator = 0.0f;
-    g_samples[i].fStartTime = GetExactTime();
-    g_samples[i].fChildrenSampleTime = 0.0f;
+    auto& sample = *it;
+
+    if (sample.bValid)
+    {
+        sample.iOpenProfiles++;
+        sample.iProfileInstances++;
+        sample.fStartTime = GetExactTime();
+
+        assert(sample.iOpenProfiles == 1);
+        return;
+    }
+
+    strcpy(sample.szName, name);
+    sample.bValid = true;
+    sample.iOpenProfiles = 1;
+    sample.iProfileInstances = 1;
+    sample.fAccumulator = 0.0f;
+    sample.fStartTime = GetExactTime();
+    sample.fChildrenSampleTime = 0.0f;
 }
+
+
 void ProfileEnd(const char* name){
     unsigned int i = 0;
     unsigned int numParents = 0;
